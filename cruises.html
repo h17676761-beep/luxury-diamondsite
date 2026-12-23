@@ -57,6 +57,11 @@
 const statusEl = document.getElementById("status");
 const resultsEl = document.getElementById("results");
 
+function toUsDate(iso) {
+  const [y, m, d] = iso.split("-");
+  return `${m}/${d}/${y}`;
+}
+
 function esc(s) {
   return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
@@ -72,8 +77,15 @@ document.getElementById("search").addEventListener("submit", async (e) => {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        endpoint: "availability/get-boats",
-        body: { date: f.date.value, adults: Number(f.adults.value) }
+        endpoint: "availability/search",
+        body: {
+          from: toUsDate(f.date.value),
+          to: "",
+          cabins: [{ adults: Number(f.adults.value), children: [] }],
+          guests: String(Number(f.adults.value)),
+          category: "", tour_length: "", boat_type: "",
+          price_from: "", price_to: "", only_price: ""
+        }
       })
     });
     const data = await res.json();
@@ -81,7 +93,8 @@ document.getElementById("search").addEventListener("submit", async (e) => {
       statusEl.textContent = data.error || "Search failed. Please try again.";
       return;
     }
-    const boats = Array.isArray(data) ? data : (data.boats || data.data || []);
+    let boats = Array.isArray(data) ? data : (data.boats || data.data || []);
+    if (boats.length && Array.isArray(boats[0])) boats = boats.flat();
     if (!boats.length) {
       statusEl.textContent = "No cruises found for these dates.";
       return;
