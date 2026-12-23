@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Galapagos cruise prices</title>
-<meta name="description" content="Live Galapagos cruise availability and per-person prices from Luxury Diamond.">
+<title>Live cruise prices</title>
+<meta name="description" content="Live cruise prices from MyTrip. Compare cruises and choose your trip, then book and pay on MyTrip.ai.">
 <link rel="stylesheet" href="styles.css">
+<style>
+  .cruise-card { display:flex; flex-direction:column; gap:10px; }
+  .cruise-card h3 { margin:0; }
+  .price-line { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
+  .price { font-size:1.5rem; font-weight:600; font-variant-numeric:tabular-nums; }
+  .cruise-card .btn { align-self:flex-start; margin-top:auto; }
+  .stamp { font-size:.85rem; }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -22,22 +30,23 @@
   </nav>
 
   <header style="padding:28px 0 16px">
-    <div class="kicker">Live availability</div>
-    <h1 style="margin-top:8px;font-size:clamp(30px,5vw,46px)">Galapagos cruise prices</h1>
-    <p class="muted" style="margin-top:14px">Search by date and number of travelers. Prices come from the booking system at the time of search and can change before you book.</p>
+    <div class="kicker">Live prices</div>
+    <h1 style="margin-top:8px;font-size:clamp(30px,5vw,46px)">Live cruise prices</h1>
+    <p class="muted" style="margin-top:14px">Prices come straight from MyTrip when this page opens and update every 10 minutes. Final prices are confirmed on MyTrip.ai before you pay.</p>
+    <p class="note stamp" id="updated" role="status"></p>
   </header>
 </div>
 
 <section class="band">
   <div class="wrap card">
     <form id="search">
-      <label>Departure date
-        <input name="date" type="date" required>
+      <label>Departure date (optional)
+        <input name="date" type="date">
       </label>
       <label>Adults
         <input name="adults" type="number" min="1" max="8" value="2" required>
       </label>
-      <button class="btn" type="submit">Search cruises</button>
+      <button class="btn" type="submit">Check availability</button>
     </form>
     <p class="note" id="status" role="status"></p>
   </div>
@@ -50,28 +59,71 @@
 </section>
 
 <footer class="footer">
-  <div class="wrap legal">© 2026 Luxury Diamond. Prices are shown as returned by the booking system and are subject to availability.</div>
+  <div class="wrap legal">© 2026 Luxury Diamond. Luxury Diamond is a reseller. Bookings and payments are made on MyTrip.ai, and prices are subject to availability.</div>
 </footer>
 
 <script>
+const BOOK_URL = "https://app.mytrip.ai/";
 const statusEl = document.getElementById("status");
 const resultsEl = document.getElementById("results");
+const updatedEl = document.getElementById("updated");
 
-function toUsDate(iso) {
-  const [y, m, d] = iso.split("-");
-  return `${m}/${d}/${y}`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = n => (n === null || n === undefined || n === "" || isNaN(Number(n)) || Number(n) <= 0)
+  ? null
+  : new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(Number(n));
+
+function cardHtml(c) {
+  const price = money(c.min_price);
+  return `
+    <article class="card cruise-card">
+      <h3>${esc(c.name)}</h3>
+      ${c.description ? `<p class="muted">${esc(c.description)}</p>` : ""}
+      <div class="price-line">
+        ${price
+          ? `<span class="price">${esc(price)}</span><span class="note">from, per person</span>`
+          : `<span class="note">Price on request</span>`}
+      </div>
+      <a class="btn" href="${BOOK_URL}" target="_blank" rel="noopener">Book on MyTrip.ai</a>
+    </article>`;
 }
 
-function esc(s) {
-  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function render(list) {
+  resultsEl.innerHTML = list.map(cardHtml).join("");
 }
 
+async function loadLive() {
+  statusEl.textContent = "Loading live prices…";
+  try {
+    const res = await fetch("/api/live-cruises");
+    const data = await res.json();
+    if (!res.ok) {
+      statusEl.textContent = data.error || "Live prices are unavailable right now.";
+      return;
+    }
+    const list = data.cruises || [];
+    if (!list.length) {
+      statusEl.textContent = "No cruises are listed right now.";
+      return;
+    }
+    render(list);
+    statusEl.textContent = `${list.length} cruise(s) with live prices.`;
+    if (data.updated_at) {
+      updatedEl.textContent = "Last updated " + new Date(data.updated_at).toLocaleString();
+    }
+  } catch {
+    statusEl.textContent = "Could not reach the price service. Please try again later.";
+  }
+}
+
+// Optional date check: uses the same live feed, filtered by the availability search.
 document.getElementById("search").addEventListener("submit", async (e) => {
   e.preventDefault();
   const f = e.target;
+  if (!f.date.value) { loadLive(); return; }
+  const [y, m, d] = f.date.value.split("-");
+  statusEl.textContent = "Checking availability…";
   resultsEl.innerHTML = "";
-  statusEl.textContent = "Searching…";
-
   try {
     const res = await fetch("/api/cruise-prices", {
       method: "POST",
@@ -79,8 +131,7 @@ document.getElementById("search").addEventListener("submit", async (e) => {
       body: JSON.stringify({
         endpoint: "availability/search",
         body: {
-          from: toUsDate(f.date.value),
-          to: "",
+          from: `${m}/${d}/${y}`, to: "",
           cabins: [{ adults: Number(f.adults.value), children: [] }],
           guests: String(Number(f.adults.value)),
           category: "", tour_length: "", boat_type: "",
@@ -89,27 +140,23 @@ document.getElementById("search").addEventListener("submit", async (e) => {
       })
     });
     const data = await res.json();
-    if (!res.ok) {
-      statusEl.textContent = data.error || "Search failed. Please try again.";
-      return;
-    }
+    if (!res.ok) { statusEl.textContent = data.error || "Search failed. Please try again."; return; }
     let boats = Array.isArray(data) ? data : (data.boats || data.data || []);
     if (boats.length && Array.isArray(boats[0])) boats = boats.flat();
-    if (!boats.length) {
-      statusEl.textContent = "No cruises found for these dates.";
-      return;
-    }
-    statusEl.textContent = `${boats.length} cruise(s) found.`;
-    resultsEl.innerHTML = boats.map(b => `
-      <article class="card">
-        <h3>${esc(b.name || b.boat_name || "Cruise")}</h3>
-        <p class="muted">${esc(b.description || "")}</p>
-        <p><strong>${esc(b.price || b.min_price || "Price on request")}</strong> <span class="note">per person</span></p>
-      </article>`).join("");
+    const list = boats.map(b => ({
+      name: b.name || b.boat_name || "Cruise",
+      description: b.description || "",
+      min_price: b.price || b.min_price || b.price_from || null,
+    }));
+    if (!list.length) { statusEl.textContent = "No cruises found for these dates."; return; }
+    render(list);
+    statusEl.textContent = `${list.length} cruise(s) available on ${f.date.value}.`;
   } catch {
     statusEl.textContent = "Could not reach the booking service. Please try again later.";
   }
 });
+
+loadLive();
 </script>
 <script>
   window.rchatSettings = {
