@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Contact Luxury Diamond</title>
+<meta name="description" content="Contact Luxury Diamond to ask about a travel package.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html">Luxury Diamond</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="travel-packages.html">Packages</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+      <li><a href="policies.html">Policies</a></li><li><a href="privacy.html">Privacy</a></li>
+    </ul>
+  </nav>
+
+  <header style="padding:28px 0 16px">
+    <div class="kicker">Contact</div>
+    <h1 style="margin-top:8px;font-size:clamp(30px,5vw,46px)">Contact us</h1>
+    <p class="muted" style="font-size:18px;margin-top:14px">Tell us which package you are interested in. We will reply within <span class="placeholder">[response time, e.g. one business day]</span>.</p>
+  </header>
+</div>
+
+<section class="band">
+  <div class="wrap" style="max-width:720px">
+    <div class="card">
+      <h2>Send us a message</h2>
+      <form id="enquiry" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contact">
+        <p style="display:none"><label>Don’t fill this out: <input name="bot-field"></label></p>
+        <label>Full name
+          <input name="name" type="text" autocomplete="name" required>
+        </label>
+        <label>Email
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <label>Phone (optional)
+          <input name="phone" type="tel" autocomplete="tel">
+        </label>
+        <label>What are you interested in?
+          <select name="interest">
+            <option>A ready-made package</option>
+                        <option>Something else</option>
+          </select>
+        </label>
+        <label>Travel dates and number of travelers
+          <input name="dates" type="text" placeholder="e.g. March 2027, 2 adults">
+        </label>
+        <label>Message
+          <textarea name="message" placeholder="Destinations, budget, travel style, anything we should know"></textarea>
+        </label>
+        <button class="btn" type="submit">Send enquiry</button>
+        
+      </form>
+    </div>
+</div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Questions</div>
+    <h2>Good to know</h2>
+    <details><summary>How quickly will I hear back?</summary><p>We reply within <span class="placeholder">[response time]</span> on business days.</p></details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Luxury Diamond</strong>
+      <p>Ready-made travel packages, booked and paid for on MyTrip.ai.</p>
+    </div>
+    <div>
+      <ul>
+        <li><a href="travel-packages.html">Packages</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="policies.html">Policies</a></li><li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">© 2026 Luxury Diamond.</div>
+</footer>
+
+<script>
+  window.rchatSettings = {
+    assistantPath: "6b2b9a1fc80673d91980c618-assistant",
+    widgetSlug: "my-companys-workspace-30213-chat-widget"
+  };
+</script>
+<script src="https://chatw.mytrip.ai/widget/launch.js" async></script>
+<!-- MyTrip.AI Visitor Tracking -->
+<script src="https://chatw.mytrip.ai/track/mttrack.min.js" data-mttrack-assistant="6b2b9a1fc80673d91980c618-assistant" data-mttrack-api="https://apicrm.mytrip.ai" async></script>
+</body>
+</html>

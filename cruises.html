@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Galapagos cruise prices</title>
+<meta name="description" content="Live Galapagos cruise availability and per-person prices from Luxury Diamond.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html">Luxury Diamond</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="travel-packages.html">Packages</a></li>
+      <li><a href="cruises.html" aria-current="page">Cruises</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="policies.html">Policies</a></li><li><a href="privacy.html">Privacy</a></li>
+    </ul>
+  </nav>
+
+  <header style="padding:28px 0 16px">
+    <div class="kicker">Live availability</div>
+    <h1 style="margin-top:8px;font-size:clamp(30px,5vw,46px)">Galapagos cruise prices</h1>
+    <p class="muted" style="margin-top:14px">Search by date and number of travelers. Prices come from the booking system at the time of search and can change before you book.</p>
+  </header>
+</div>
+
+<section class="band">
+  <div class="wrap card">
+    <form id="search">
+      <label>Departure date
+        <input name="date" type="date" required>
+      </label>
+      <label>Adults
+        <input name="adults" type="number" min="1" max="8" value="2" required>
+      </label>
+      <button class="btn" type="submit">Search cruises</button>
+    </form>
+    <p class="note" id="status" role="status"></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div id="results" class="grid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap legal">© 2026 Luxury Diamond. Prices are shown as returned by the booking system and are subject to availability.</div>
+</footer>
+
+<script>
+const statusEl = document.getElementById("status");
+const resultsEl = document.getElementById("results");
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+document.getElementById("search").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target;
+  resultsEl.innerHTML = "";
+  statusEl.textContent = "Searching…";
+
+  try {
+    const res = await fetch("/api/cruise-prices", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        endpoint: "availability/get-boats",
+        body: { date: f.date.value, adults: Number(f.adults.value) }
+      })
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      statusEl.textContent = data.error || "Search failed. Please try again.";
+      return;
+    }
+    const boats = Array.isArray(data) ? data : (data.boats || data.data || []);
+    if (!boats.length) {
+      statusEl.textContent = "No cruises found for these dates.";
+      return;
+    }
+    statusEl.textContent = `${boats.length} cruise(s) found.`;
+    resultsEl.innerHTML = boats.map(b => `
+      <article class="card">
+        <h3>${esc(b.name || b.boat_name || "Cruise")}</h3>
+        <p class="muted">${esc(b.description || "")}</p>
+        <p><strong>${esc(b.price || b.min_price || "Price on request")}</strong> <span class="note">per person</span></p>
+      </article>`).join("");
+  } catch {
+    statusEl.textContent = "Could not reach the booking service. Please try again later.";
+  }
+});
+</script>
+<script>
+  window.rchatSettings = {
+    assistantPath: "6b2b9a1fc80673d91980c618-assistant",
+    widgetSlug: "my-companys-workspace-30213-chat-widget"
+  };
+</script>
+<script src="https://chatw.mytrip.ai/widget/launch.js" async></script>
+<!-- MyTrip.AI Visitor Tracking -->
+<script src="https://chatw.mytrip.ai/track/mttrack.min.js" data-mttrack-assistant="6b2b9a1fc80673d91980c618-assistant" data-mttrack-api="https://apicrm.mytrip.ai" async></script>
+</body>
+</html>

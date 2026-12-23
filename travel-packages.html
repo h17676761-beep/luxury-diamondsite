@@ -1,0 +1,280 @@
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Travel packages</title>
+<meta name="claude:search" content="A browsable catalog of travel packages with filters for destination, trip length, budget and travel style, plus a side-by-side compare list. Sample data only.">
+<style>
+:root{--bg:#f6f1e7;--surface:#fffdf8;--fg:#1d2420;--muted:#5d6660;--line:#e2d9c8;--accent:#2f6b5c;--accent-ink:#fff;--warm:#c8703a;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a17;--surface:#1d2521;--fg:#ece6d8;--muted:#a6aea6;--line:#2f3a34;--accent:#7fc3ae;--accent-ink:#0f1613;--warm:#e39a68;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141a17;--surface:#1d2521;--fg:#ece6d8;--muted:#a6aea6;--line:#2f3a34;--accent:#7fc3ae;--accent-ink:#0f1613;--warm:#e39a68;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 96px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1}
+h2{font-size:20px}
+h3{font-size:18px;line-height:1.3}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:1180px;margin:0 auto}
+.masthead{display:grid;gap:8px;padding:8px 0 20px}
+.kicker{text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted)}
+.sub{color:var(--muted);max-width:60ch;margin:0}
+.layout{display:grid;gap:24px}
+@media (min-width:900px){.layout{grid-template-columns:260px 1fr;align-items:start}.filters{position:sticky;top:16px}}
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:16px}
+.filters label,legend{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:6px}
+.filters select,.filters input{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+fieldset{border:0;margin:0;padding:0;display:grid;gap:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip,.btn,.close{padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-size:13px}
+.btn{padding:8px 12px;border-radius:8px}
+.chip[aria-pressed="true"],.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn[aria-pressed="true"]{border-color:var(--warm);color:var(--warm)}
+.reset{background:none;border:0;color:var(--accent);padding:0;justify-self:start;text-decoration:underline}
+.results-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.count{color:var(--muted)}
+.sort select{padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface)}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card-art{height:130px;position:relative;background:var(--art,#2f6b5c)}
+.card-art::after{content:attr(data-place);position:absolute;left:14px;bottom:10px;font-family:Fraunces,Georgia,serif;font-size:22px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.card-body{padding:14px 16px 16px;display:grid;gap:10px;flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;color:var(--muted)}
+.meta span{border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.incl{margin:0;padding-left:18px;color:var(--muted)}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:6px}
+.price{font-variant-numeric:tabular-nums}
+.price strong{font-size:20px}
+.price small,.note{color:var(--muted)}
+.note{font-size:12px;margin:0}
+.btns{display:flex;gap:8px}
+.compare{position:fixed;left:0;right:0;bottom:0;padding:12px max(16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;z-index:5}
+.names{color:var(--muted);min-width:0}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:32px;text-align:center;color:var(--muted)}
+dialog{border:1px solid var(--line);border-radius:14px;padding:0;background:var(--surface);color:var(--fg);width:min(640px,calc(100vw - 32px));max-height:86vh}
+dialog::backdrop{background:rgba(0,0,0,.4)}
+.dlg-head{padding:18px 20px 0;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.dlg-body{padding:14px 20px 22px;display:grid;gap:14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+</style>
+
+<div class="wrap">
+  <nav style="display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;padding:18px 0" aria-label="Main">
+    <a href="index.html" style="font-family:Fraunces,Georgia,serif;font-size:22px;font-weight:600;color:var(--fg);text-decoration:none">Luxury Diamond</a>
+    <span style="display:flex;flex-wrap:wrap;gap:4px 16px"><a href="index.html" style="color:var(--fg)">Home</a><a href="travel-packages.html" aria-current="page" style="color:var(--accent);font-weight:500">Packages</a><a href="about.html" style="color:var(--fg)">About</a><a href="contact.html" style="color:var(--fg)">Contact</a><a href="policies.html" style="color:var(--fg)">Policies</a><a href="privacy.html" style="color:var(--fg)">Privacy</a></span>
+  </nav>
+  <header class="masthead">
+    <div class="kicker">Sample catalog · illustrative prices</div>
+    <h1>Travel packages</h1>
+    <p class="sub">Filter by destination, trip length and travel style. Compare up to three packages side by side.</p>
+  </header>
+  <div class="layout">
+    <aside class="filters" aria-label="Filters">
+      <div><label for="q">Search</label><input id="q" type="search" placeholder="City, country or package name"></div>
+      <div><label for="dest">Destination</label><select id="dest"><option value="">All destinations</option></select></div>
+      <div><label for="maxPrice">Max budget per person</label>
+        <select id="maxPrice">
+          <option value="">Any budget</option>
+          <option value="1000">Up to $1,000</option>
+          <option value="2000">Up to $2,000</option>
+          <option value="3500">Up to $3,500</option>
+          <option value="6000">Up to $6,000</option>
+        </select>
+      </div>
+      <fieldset><legend>Trip length</legend><div class="chips" id="lenChips"></div></fieldset>
+      <fieldset><legend>Travel style</legend><div class="chips" id="styleChips"></div></fieldset>
+      <button class="reset" id="reset" type="button">Clear all filters</button>
+    </aside>
+    <section aria-live="polite">
+      <div class="results-bar">
+        <div class="count" id="count"></div>
+        <div class="sort">
+          <select id="sort" aria-label="Sort">
+            <option value="rec">Recommended</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="days">Shortest first</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="empty" id="empty" hidden>No packages match these filters. Try clearing one of them.</div>
+    </section>
+  </div>
+</div>
+
+<div class="compare" id="compareBar" hidden>
+  <div class="names" id="compareNames"></div>
+  <div class="btns">
+    <button class="btn" id="clearCompare" type="button">Clear</button>
+    <button class="btn primary" id="openCompare" type="button">Compare</button>
+  </div>
+</div>
+
+<dialog id="detail">
+  <div class="dlg-head">
+    <div><div class="kicker" id="dPlace"></div><h2 id="dTitle"></h2></div>
+    <button class="close" type="button" data-close>Close</button>
+  </div>
+  <div class="dlg-body" id="dBody"></div>
+</dialog>
+
+<dialog id="compareDlg">
+  <div class="dlg-head"><h2>Compare packages</h2><button class="close" type="button" data-close>Close</button></div>
+  <div class="dlg-body" id="cBody"></div>
+</dialog>
+
+<footer style="margin-top:40px;padding:28px 0 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;text-align:center" class="wrap">
+  Luxury Diamond · <a href="contact.html" style="color:var(--muted)">Contact</a> · <a href="policies.html" style="color:var(--muted)">Policies</a> · <a href="privacy.html" style="color:var(--muted)">Privacy</a> · Prices are illustrative until replaced with confirmed offers.
+</footer>
+
+<script>
+const PACKAGES = [
+{id:2,title:"Desert Light Retreat",place:"Wadi Rum",country:"Jordan",style:"Adventure",days:4,price:980,rating:4.8,art:"#c8703a",inc:["Desert camp, 3 nights","Jeep safari","Guide","Meals"],highlights:"Stargazing, sunrise trek, Bedouin dinner."},
+{id:4,title:"Kyoto Slow Season",place:"Kyoto",country:"Japan",style:"Culture",days:7,price:3120,rating:4.9,art:"#7a4e6e",inc:["Ryokan, 4 nights","Hotel, 2 nights","Tea ceremony","Rail pass"],highlights:"Early temple visits, a kaiseki dinner, a bamboo grove walk."},
+{id:5,title:"Maldives Overwater Stay",place:"North Malé Atoll",country:"Maldives",style:"Beach",days:5,price:4450,rating:4.7,art:"#2b7a95",inc:["Overwater villa, 4 nights","Seaplane transfer","Half-board","Snorkel gear"],highlights:"Private reef, dive intro, ocean-view dining."},
+{id:7,title:"Marrakech & the Atlas",place:"Marrakech",country:"Morocco",style:"Culture",days:5,price:1120,rating:4.5,art:"#9a5b2c",inc:["Riad, 4 nights","Atlas day trip","Guide in medina","Breakfast daily"],highlights:"Medina walks, cooking class, Ourika valley hike."},
+{id:8,title:"Patagonia Trail Edge",place:"Torres del Paine",country:"Chile",style:"Adventure",days:10,price:4960,rating:4.9,art:"#3d5a4a",inc:["Refugio and camp nights","Park entry","Guided W trek","Transfers"],highlights:"Glacier views, lake crossings, pack-light hut stays."},
+{id:10,title:"Bali Family Routine",place:"Ubud & Seminyak",country:"Indonesia",style:"Beach",days:7,price:1890,rating:4.5,art:"#4f8a5b",inc:["Two hotels, 6 nights","Private driver","Rice terrace tour","Kids club access"],highlights:"Temple visit, cooking class, two beach days."},
+{id:13,title:"Northern Thailand Temples & Hills",place:"Chiang Mai",country:"Thailand",style:"Culture",days:6,price:1260,rating:4.7,art:"#b8622f",inc:["Hotel, 5 nights","Temple tour","Hill-tribe village walk","Breakfast daily"],highlights:"Night bazaar, Doi Suthep at sunrise, cooking class."},
+{id:14,title:"Hanoi to Ha Long Bay",place:"Hanoi & Ha Long",country:"Vietnam",style:"Culture",days:7,price:1580,rating:4.6,art:"#4d7c5f",inc:["Hotels, 6 nights","Ha Long Bay overnight cruise","Hanoi food walk","Domestic flight"],highlights:"Old Quarter street food, junk boat sunset, rice field rides."},
+{id:15,title:"Seoul & Jeju Island",place:"Seoul & Jeju",country:"South Korea",style:"City",days:8,price:2640,rating:4.7,art:"#3e5b8a",inc:["Hotels, 6 nights","Train pass","Jeju day tour","Breakfast daily"],highlights:"Palace visits, night markets, coastal walk on Jeju."},
+{id:16,title:"Rajasthan Royal Circuit",place:"Jaipur & Jodhpur",country:"India",style:"Culture",days:9,price:2290,rating:4.8,art:"#b3472f",inc:["Heritage hotels, 8 nights","Private driver","Local guides","Breakfast daily"],highlights:"Amber Fort, blue city of Jodhpur, camel ride at dusk."},
+{id:17,title:"Tea Country & the South Coast",place:"Ella & Mirissa",country:"Sri Lanka",style:"Beach",days:8,price:1450,rating:4.6,art:"#3c7a6b",inc:["Hotels, 7 nights","Private driver","Hill-country train ride","Whale watching"],highlights:"Tea estates, hill train, surf beaches on the south coast."},
+{id:18,title:"Kathmandu Valley & Pokhara",place:"Kathmandu & Pokhara",country:"Nepal",style:"Adventure",days:6,price:1190,rating:4.7,art:"#6b6b8f",inc:["Hotels, 5 nights","Flight to Pokhara","Hill walk guide","Breakfast daily"],highlights:"Temple squares, Annapurna views, sunrise hill hike."},
+{id:19,title:"Penang & Langkawi",place:"Penang & Langkawi",country:"Malaysia",style:"Beach",days:6,price:1070,rating:4.5,art:"#2e8b7d",inc:["Hotels, 5 nights","Ferry to Langkawi","Mangrove kayaking","Breakfast daily"],highlights:"George Town street art, cable car, island boat tour."},
+{id:20,title:"Paro & Thimphu Slow Journey",place:"Paro & Thimphu",country:"Bhutan",style:"Culture",days:6,price:4200,rating:4.9,art:"#7a5c3f",inc:["Lodges, 5 nights","Sustainable Development Fee","Licensed guide","Meals"],highlights:"Tiger's Nest hike, dzong visits, farmhouse lunch."},
+{id:21,title:"Palawan Lagoon Days",place:"El Nido, Palawan",country:"Philippines",style:"Beach",days:5,price:1690,rating:4.7,art:"#2a7f9e",inc:["Resort, 4 nights","Island hopping","Airport transfers","Breakfast daily"],highlights:"Limestone lagoons, snorkel sites, beach bar sunset."},
+{id:22,title:"Muscat & the Wahiba Sands",place:"Muscat & Wahiba",country:"Oman",style:"Adventure",days:5,price:1560,rating:4.6,art:"#a6793e",inc:["Hotels, 3 nights","Desert camp, 1 night","4x4 desert drive","Local guide"],highlights:"Wadi Shab swim, dune sunset, the old souq."}
+];
+const LENGTHS=[{key:"short",label:"1–4 days",test:d=>d<=4},{key:"mid",label:"5–7 days",test:d=>d>=5&&d<=7},{key:"long",label:"8+ days",test:d=>d>=8}];
+const STYLES=["Beach","City","Culture","Adventure"];
+const fmt=n=>"$"+n.toLocaleString("en-US");
+const state={q:"",dest:"",max:"",lens:new Set(),styles:new Set(),sort:"rec",compare:new Set()};
+const $=id=>document.getElementById(id);
+const find=id=>PACKAGES.find(p=>p.id===id);
+
+function buildChips(){
+  $("lenChips").innerHTML=LENGTHS.map(l=>`<button class="chip" type="button" aria-pressed="false" data-len="${l.key}">${l.label}</button>`).join("");
+  $("styleChips").innerHTML=STYLES.map(s=>`<button class="chip" type="button" aria-pressed="false" data-style="${s}">${s}</button>`).join("");
+  const dests=[...new Set(PACKAGES.map(p=>p.country))].sort();
+  $("dest").insertAdjacentHTML("beforeend",dests.map(d=>`<option value="${d}">${d}</option>`).join(""));
+}
+
+function visible(){
+  const q=state.q.trim().toLowerCase();
+  const sorters={rec:(a,b)=>b.rating-a.rating,"price-asc":(a,b)=>a.price-b.price,"price-desc":(a,b)=>b.price-a.price,days:(a,b)=>a.days-b.days};
+  return PACKAGES.filter(p=>{
+    if(q&&!`${p.title} ${p.place} ${p.country}`.toLowerCase().includes(q))return false;
+    if(state.dest&&p.country!==state.dest)return false;
+    if(state.max&&p.price>Number(state.max))return false;
+    if(state.lens.size&&![...state.lens].some(k=>LENGTHS.find(l=>l.key===k).test(p.days)))return false;
+    if(state.styles.size&&!state.styles.has(p.style))return false;
+    return true;
+  }).sort(sorters[state.sort]);
+}
+
+function card(p){
+  const added=state.compare.has(p.id);
+  return `<article class="card">
+    <div class="card-art" style="--art:${p.art}" data-place="${p.place}"></div>
+    <div class="card-body">
+      <div class="meta"><span>${p.days} days</span><span>${p.style}</span><span>★ ${p.rating.toFixed(1)}</span></div>
+      <h3>${p.title}</h3>
+      <ul class="incl">${p.inc.slice(0,3).map(i=>`<li>${i}</li>`).join("")}</ul>
+      <div class="card-foot">
+        <div class="price"><small>From</small> <strong>${fmt(p.price)}</strong> <small>pp</small></div>
+        <div class="btns">
+          <a class="btn primary" href="https://app.mytrip.ai/" target="_blank" rel="noopener">Book</a>
+          <button class="btn" type="button" data-detail="${p.id}">Details</button>
+          <button class="btn" type="button" data-compare="${p.id}" aria-pressed="${added}">${added?"Added":"Compare"}</button>
+        </div>
+      </div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  const list=visible();
+  $("grid").innerHTML=list.map(card).join("");
+  $("count").textContent=`${list.length} of ${PACKAGES.length} packages`;
+  $("empty").hidden=list.length>0;
+  document.querySelectorAll("[data-len]").forEach(b=>b.setAttribute("aria-pressed",state.lens.has(b.dataset.len)));
+  document.querySelectorAll("[data-style]").forEach(b=>b.setAttribute("aria-pressed",state.styles.has(b.dataset.style)));
+  const ids=[...state.compare];
+  $("compareBar").hidden=ids.length===0;
+  $("compareNames").textContent=ids.map(id=>find(id).title).join(" · ");
+}
+
+function openDetail(id){
+  const p=find(id);
+  $("dPlace").textContent=`${p.place}, ${p.country}`;
+  $("dTitle").textContent=p.title;
+  $("dBody").innerHTML=`<p>${p.highlights}</p>
+    <div><strong>Included</strong><ul class="incl">${p.inc.map(i=>`<li>${i}</li>`).join("")}</ul></div>
+    <p class="note">Sample price per person, twin share, before taxes and flights. Book and pay on MyTrip.ai.</p><p><a class="btn primary" href="https://app.mytrip.ai/" target="_blank" rel="noopener">Book on MyTrip.ai</a></p>`;
+  $("detail").showModal();
+}
+
+function openCompare(){
+  const items=[...state.compare].map(find);
+  if(!items.length)return;
+  const row=(label,fn)=>`<tr><th>${label}</th>${items.map(p=>`<td>${fn(p)}</td>`).join("")}</tr>`;
+  $("cBody").innerHTML=`<table>
+    ${row("Package",p=>`<strong>${p.title}</strong><br><span class="note">${p.place}</span>`)}
+    ${row("Price pp",p=>fmt(p.price))}
+    ${row("Length",p=>`${p.days} days`)}
+    ${row("Style",p=>p.style)}
+    ${row("Rating",p=>`★ ${p.rating.toFixed(1)}`)}
+    ${row("Included",p=>`<ul class="incl">${p.inc.map(i=>`<li>${i}</li>`).join("")}</ul>`)}
+  </table>`;
+  $("compareDlg").showModal();
+}
+
+function toggle(set,v){set.has(v)?set.delete(v):set.add(v)}
+function clearFilters(){
+  state.q="";state.dest="";state.max="";state.lens.clear();state.styles.clear();state.sort="rec";
+  $("q").value="";$("dest").value="";$("maxPrice").value="";$("sort").value="rec";
+}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button");
+  if(!t)return;
+  if(t.dataset.len)toggle(state.lens,t.dataset.len);
+  else if(t.dataset.style)toggle(state.styles,t.dataset.style);
+  else if(t.dataset.detail)return openDetail(Number(t.dataset.detail));
+  else if(t.dataset.compare){
+    const id=Number(t.dataset.compare);
+    if(state.compare.has(id))state.compare.delete(id);
+    else if(state.compare.size<3)state.compare.add(id);
+    else{$("compareNames").textContent="You can compare up to three packages.";return}
+  }
+  else if(t.hasAttribute("data-close")){t.closest("dialog").close();return}
+  else if(t.id==="reset")clearFilters();
+  else if(t.id==="clearCompare")state.compare.clear();
+  else if(t.id==="openCompare")return openCompare();
+  render();
+});
+
+$("q").addEventListener("input",e=>{state.q=e.target.value;render()});
+$("dest").addEventListener("change",e=>{state.dest=e.target.value;render()});
+$("maxPrice").addEventListener("change",e=>{state.max=e.target.value;render()});
+$("sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
+
+buildChips();
+render();
+</script><script>
+  window.rchatSettings = {
+    assistantPath: "6b2b9a1fc80673d91980c618-assistant",
+    widgetSlug: "my-companys-workspace-30213-chat-widget"
+  };
+</script>
+<script src="https://chatw.mytrip.ai/widget/launch.js" async></script>
+<!-- MyTrip.AI Visitor Tracking -->
+<script src="https://chatw.mytrip.ai/track/mttrack.min.js" data-mttrack-assistant="6b2b9a1fc80673d91980c618-assistant" data-mttrack-api="https://apicrm.mytrip.ai" async></script>
+
