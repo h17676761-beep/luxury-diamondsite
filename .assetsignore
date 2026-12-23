@@ -1,0 +1,8 @@
+wrangler.jsonc
+src
+functions
+netlify
+netlify.toml
+node_modules
+.git
+.wrangler
