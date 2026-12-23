@@ -1,0 +1,394 @@
+/*
+Theme Name: MyTrip Cruise
+Theme URI: https://mytrip.ai/cruise-theme
+Author: MyTrip.AI
+Author URI: https://mytrip.ai
+Description: Turnkey cruise booking theme for the MyTrip.AI Cruise Booking Engine plugin. Ships the search form and booking pages pre-placed and styled, so a cruise site looks good and works the moment the theme and plugin are activated together. Design language: understated luxury-expedition (slate, cloud-grey, white; high-contrast serif display; geometric sans).
+Requires at least: 6.5
+Tested up to: 6.7
+Requires PHP: 7.4
+Version: 0.7.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: mytrip-cruise
+Tags: full-site-editing, block-patterns, travel, custom-colors, custom-menu, featured-images
+*/
+
+/* ----------------------------------------------------------------------------
+   MyTrip Cruise — supplementary styles
+   Palette/type/spacing tokens live in theme.json. This file covers what
+   theme.json cannot: the cinematic hero, uppercase tracking, and restyling of
+   the plugin's shortcode output (search form, results cards, boat detail) onto
+   the theme's tokens so the whole site reads as one luxury brand.
+   Design target: Aqua Expeditions — muted slate on cloud-grey, high-contrast
+   serif display, geometric-sans labels, understated squared controls.
+   ---------------------------------------------------------------------------- */
+
+:root {
+  --ink: #20262B;        /* near-black slate — headings/body */
+  --mist: #5E6B75;       /* secondary text */
+  --cloud: #ECEEEF;      /* page background (cool light grey) */
+  --white: #FFFFFF;      /* cards */
+  --slate-dark: #3A4A57; /* dark bands (header/footer/table headers) */
+  --slate: #425563;      /* primary accent — CTAs, links */
+  --slate-hover: #20262B;/* button hover */
+  --aqua: #A9D6DA;       /* light accent on dark */
+  --champagne: #C2A878;  /* restrained metallic accent */
+  --line: #DEE2E4;       /* hairline borders */
+  --shadow: 0 24px 60px rgba(32,38,43,0.14);
+  --shadow-soft: 0 14px 36px rgba(32,38,43,0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+body {
+  background: var(--cloud);
+  color: var(--ink);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--slate); color: #fff; }
+
+.wp-block-table table, table,
+.mytrip-yacht-departures, .mytrip-departures { font-variant-numeric: tabular-nums; }
+
+/* ---- Headings: high-contrast serif; display sizes uppercase + tracked ---- */
+h1, h2, h3, h4, .wp-block-heading { font-family: 'Cormorant Garamond', Georgia, serif; }
+h1, h2 { text-transform: uppercase; }
+h1 { letter-spacing: 0.015em; }
+h2 { letter-spacing: 0.025em; }
+h3 { letter-spacing: 0.01em; font-weight: 600; }
+
+/* ---- Eyebrow / kicker ---- */
+.eyebrow {
+  font-family: Jost, 'Century Gothic', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--slate);
+}
+.hero-plate .eyebrow, .is-dark .eyebrow { color: var(--aqua); }
+
+/* ============================= HEADER / NAV ============================= */
+.site-header {
+  font-family: Jost, 'Century Gothic', sans-serif;
+}
+.site-header.is-sticky {
+  position: sticky; top: 0; z-index: 60;
+  background: color-mix(in srgb, var(--slate-dark) 92%, transparent);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+
+/* No stray gaps between the header, content and footer bands — the root
+   block-gap used to leave a page-coloured strip under the header and above
+   the footer. Keep the three top-level regions flush. */
+.wp-site-blocks > main,
+.wp-site-blocks > footer.wp-block-template-part,
+.wp-site-blocks > header.wp-block-template-part { margin-block-start: 0; margin-block-end: 0; }
+.site-header .wp-block-site-title a { text-transform: uppercase; letter-spacing: 0.14em; font-weight: 500; }
+.site-header .wp-block-navigation {
+  font-size: 0.82rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 400;
+}
+.site-header .wp-block-navigation a { opacity: 0.88; }
+.site-header .wp-block-navigation a:hover { opacity: 1; }
+
+/* ============================= FOOTER ============================= */
+.site-footer {
+  border-top: 1px solid rgba(194, 168, 120, 0.35); /* champagne hairline accent */
+  font-family: Jost, 'Century Gothic', sans-serif;
+}
+.site-footer__top { gap: clamp(28px, 4vw, 72px) !important; align-items: start; }
+.site-footer__brand .wp-block-site-title a {
+  text-transform: uppercase; letter-spacing: 0.14em; font-weight: 500; text-decoration: none; color: #fff;
+}
+.site-footer__tagline { max-width: 42ch; line-height: 1.75; margin-top: 14px; font-size: 0.98rem; }
+.site-footer__heading {
+  font-family: Jost, 'Century Gothic', sans-serif !important;
+  text-transform: uppercase; letter-spacing: 0.18em; font-weight: 500;
+  color: var(--aqua) !important; font-size: 0.72rem !important;
+  margin: 0 0 18px; line-height: 1;
+}
+/* Page-list / link columns — clean vertical list, quiet hover */
+.site-footer__col .wp-block-page-list { list-style: none; margin: 0; padding: 0; }
+.site-footer__col .wp-block-page-list li { margin: 0 0 11px; }
+.site-footer__col .wp-block-page-list .wp-block-pages-list__item > a,
+.site-footer__col a {
+  color: #C7CED2; text-decoration: none; font-size: 0.96rem; transition: color 0.2s ease;
+}
+.site-footer__col .wp-block-page-list a:hover,
+.site-footer__col a:hover { color: #fff; }
+.site-footer__contact { font-size: 1.02rem; margin-bottom: 10px; }
+.site-footer__contact a { color: #E6EAED; }
+/* Bottom bar — hairline divider, muted meta line(s) */
+.site-footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 10px 24px;
+}
+.site-footer__bottom p { margin: 0; letter-spacing: 0.02em; }
+@media (max-width: 781px) {
+  .site-footer__bottom { justify-content: flex-start !important; }
+}
+
+/* ============================= CINEMATIC HERO ============================= */
+.mytrip-hero { position: relative; }
+.mytrip-hero.wp-block-cover { min-height: 86vh; }
+.mytrip-hero .wp-block-cover__background { }
+.mytrip-hero__kicker { color: var(--aqua) !important; }
+.mytrip-hero h1 {
+  font-weight: 500;
+  font-size: clamp(2.8rem, 1.7rem + 4.4vw, 5.2rem);
+  line-height: 1.02;
+  text-shadow: 0 2px 30px rgba(0,0,0,0.35);
+}
+.mytrip-hero__script {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  text-transform: none;
+  font-weight: 400;
+  color: var(--aqua);
+  letter-spacing: 0;
+}
+
+/* Hero fallback gradient if no image set */
+.hero-plate {
+  background:
+    radial-gradient(120% 120% at 20% 0%, rgba(169,214,218,0.18), transparent 60%),
+    linear-gradient(160deg, #3A4A57 0%, #2d3a45 55%, #20262B 100%);
+}
+
+/* ============================= BUTTONS ============================= */
+/* Primary CTA — solid slate, uppercase, tracked, square */
+.wp-block-button__link,
+.mytrip-search-button,
+.mytrip-select-btn,
+.mytrip-btn.mytrip-btn-primary, .mytrip-reserve-btn,
+button[type="submit"] {
+  font-family: Jost, 'Century Gothic', sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.12em !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  background: var(--slate) !important;
+  color: #fff !important;
+  border: 1px solid var(--slate) !important;
+  border-radius: 2px !important;
+  padding: 14px 30px !important;
+  cursor: pointer;
+  transition: background .25s ease, border-color .25s ease, color .25s ease !important;
+  text-decoration: none !important;
+  display: inline-block;
+}
+.wp-block-button__link:hover,
+.mytrip-search-button:hover,
+.mytrip-select-btn:hover,
+.mytrip-btn.mytrip-btn-primary:hover, .mytrip-reserve-btn:hover,
+button[type="submit"]:hover {
+  background: var(--ink) !important;
+  border-color: var(--ink) !important;
+  color: #fff !important;
+}
+
+/* Secondary — ghost / outline */
+.mytrip-btn.mytrip-btn-secondary, .mytrip-inquire-btn {
+  background: transparent !important;
+  color: var(--slate) !important;
+  border: 1px solid var(--slate) !important;
+  border-radius: 2px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.12em !important;
+  font-family: Jost, sans-serif !important;
+  font-size: 0.8rem !important;
+  font-weight: 500 !important;
+  padding: 13px 28px !important;
+}
+.mytrip-btn.mytrip-btn-secondary:hover, .mytrip-inquire-btn:hover {
+  background: var(--slate) !important; color: #fff !important;
+}
+
+/* Tertiary — quiet text link */
+.mytrip-btn.mytrip-btn-tertiary, .mytrip-back-btn {
+  background: transparent !important;
+  color: var(--mist) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-family: Jost, sans-serif !important;
+  font-size: 0.75rem !important;
+  padding: 13px 24px !important;
+}
+
+/* ============================= SEARCH FORM =============================
+   Both the home hero and the results page frame the plugin's HORIZONTAL
+   search form in a white .search-topbar card (styled just below). The home
+   card gets a little breathing room under the hero headline. */
+.mytrip-hero__search { margin-top: var(--wp--preset--spacing--40); max-width: 1080px; margin-inline: auto; }
+.mytrip-filters-toggle {
+  font-family: Jost, sans-serif; text-transform: uppercase; letter-spacing: 0.12em;
+  font-size: 0.74rem; color: var(--slate); cursor: pointer;
+}
+
+/* ============================= SEARCH-RESULTS TOP BAR (horizontal form) ============================= */
+/* The horizontal search form sits in a white card across the top of the results
+   page. The plugin ships the single-row layout; the theme only frames it and
+   keeps the brand look. */
+.search-topbar {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: clamp(14px, 1.6vw, 20px) clamp(16px, 1.8vw, 22px);
+  box-shadow: var(--shadow);
+}
+.search-topbar .mytrip-search-form.mytrip-layout-horizontal { max-width: 100%; }
+.search-topbar .eyebrow { margin-bottom: 10px; display: block; color: var(--slate); }
+.search-topbar label {
+  font-family: Jost, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.search-topbar input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+.search-topbar select {
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+.search-topbar input:not([type="range"]):focus,
+.search-topbar select:focus { outline: 2px solid var(--slate); outline-offset: 1px; }
+/* The horizontal "Search" button is content-width, not full-bleed. */
+.search-topbar .mytrip-search-button { width: auto !important; margin-top: 0 !important; padding: 0 26px !important; }
+.search-topbar .mytrip-cabin-config-button { border-radius: 2px !important; }
+/* Rebrand the plugin's teal utility buttons (Show filters / cabin popup) to the
+   theme's quiet ghost look so the top bar reads as one branded control. */
+.search-topbar .mytrip-filters-toggle {
+  background: transparent !important;
+  color: var(--slate) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 2px !important;
+}
+.search-topbar .mytrip-cabin-apply-btn,
+.search-topbar .mytrip-cabin-config .mytrip-cabin-actions button,
+.search-topbar .mytrip-cabin-remove-last {
+  background: var(--slate) !important;
+  border: 1px solid var(--slate) !important;
+  color: #fff !important;
+  border-radius: 2px !important;
+}
+/* On narrow screens the plugin already wraps the row; keep the card tidy. */
+@media (max-width: 782px) {
+  .search-topbar { padding: 16px; }
+}
+
+/* ============================= SEARCH RESULTS CARDS ============================= */
+.mytrip-search-results .mytrip-results-count,
+.mytrip-results-count {
+  font-family: Jost, sans-serif; text-transform: uppercase; letter-spacing: 0.16em;
+  font-size: 0.8rem; color: var(--mist);
+}
+.mytrip-yacht-listing {
+  background: var(--white) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: box-shadow .3s ease, transform .3s ease;
+}
+.mytrip-yacht-listing:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+.mytrip-yacht-header { background: var(--slate-dark) !important; color: #fff !important; }
+.mytrip-yacht-name {
+  font-family: 'Cormorant Garamond', serif !important;
+  text-transform: uppercase; letter-spacing: 0.03em; font-weight: 500;
+}
+.mytrip-yacht-price { font-family: Jost, sans-serif; }
+.mytrip-yacht-price .amount, .mytrip-yacht-price strong { font-weight: 500; }
+
+/* Departures table */
+.mytrip-departures-table { width: 100%; border-collapse: collapse; }
+.mytrip-departures-table thead th {
+  background: var(--slate-dark) !important; color: #fff !important;
+  font-family: Jost, sans-serif !important; text-transform: uppercase; letter-spacing: 0.12em;
+  font-size: 0.72rem !important; font-weight: 500 !important; padding: 15px 16px !important; text-align: left;
+  border: 0 !important;
+}
+.mytrip-departures-table tbody td { padding: 16px !important; border-bottom: 1px solid var(--line) !important; }
+.mytrip-departures-table tbody tr:hover { background: #F6F7F8; }
+
+/* ============================= BOAT DETAIL ============================= */
+.mytrip-cabin-card {
+  background: var(--white) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 3px;
+}
+.mytrip-cabin-header, .cabin-header { background: var(--slate-dark) !important; }
+.mytrip-cabin-title, .cabin-header .cabin-title {
+  font-family: 'Cormorant Garamond', serif !important;
+  color: #fff !important; text-transform: uppercase; letter-spacing: 0.03em; font-weight: 500;
+}
+/* Itinerary "Day by Day": the plugin bakes an inline teal bar with white text
+   on .mytrip-day-header (inline !important, so the theme can't recolour the bar).
+   The theme used to ALSO paint the day TITLE, which rendered as a slate box
+   floating behind the day name on top of the bar — the "weird" look. Keep the
+   title transparent so the name sits cleanly on the plugin's bar. */
+.mytrip-day-title,
+[class*="day-title"] {
+  background: none !important;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+/* Gallery thumbnails — crisp, square-ish */
+.mytrip-boat-gallery img, [class*="gallery"] img { border-radius: 2px; }
+
+/* ============================= EMPTY STATE ============================= */
+.mytrip-no-results, .mytrip-empty {
+  background: #fff; border-left: 3px solid var(--champagne);
+  border-radius: 2px; padding: 18px 20px; color: var(--mist);
+  font-family: Jost, sans-serif;
+}
+
+/* ============================= FEATURED SHIP (media-text) ============================= */
+.mytrip-feature { background: var(--white); }
+.mytrip-feature .wp-block-media-text__content { padding: clamp(34px, 6vw, 92px); }
+.mytrip-feature .wp-block-media-text__media { min-height: 540px; }
+.mytrip-feature__meta {
+  font-family: Jost, sans-serif; color: var(--mist);
+  letter-spacing: 0.04em; font-size: 0.95rem;
+}
+.mytrip-feature__meta strong { color: var(--slate); font-weight: 600; }
+
+/* ============================= LIFE-ABOARD PHOTO STRIP ============================= */
+.mytrip-lifestrip.wp-block-gallery { gap: 10px !important; }
+.mytrip-lifestrip .wp-block-image { margin: 0; }
+.mytrip-lifestrip .wp-block-image img {
+  width: 100%; height: clamp(240px, 26vw, 360px); object-fit: cover; display: block; border-radius: 0;
+}
+
+/* ============================= CLOSING CTA ============================= */
+.mytrip-cta h2 { text-shadow: 0 2px 24px rgba(0,0,0,0.4); }
+
+/* Dark band accents */
+.is-dark .section-rule { background: var(--champagne); }
+.is-dark h3 { color: var(--aqua) !important; }
+
+/* ============================= BOAT DETAIL PAGE =============================
+   The boat page is a stack of full-width bands. Backgrounds alternate between
+   the page's cloud-grey and white (set per band in the pattern) for rhythm;
+   each band's inner content stays constrained. No sticky booking aside. */
+.boat-detail__banner { margin-bottom: 0; }
+.boat-band > .eyebrow { margin-bottom: 8px; display: block; }
+.boat-band > h2 { margin: 0 0 22px; }
+
+/* ============================= SEARCH RESULTS PAGE ============================= */
+.listing__head .eyebrow { display: block; margin-bottom: 6px; }
+.listing__head h1 { margin: 0; }
+
+/* ============================= SECTION HELPERS ============================= */
+.section-rule {
+  width: 54px; height: 2px; background: var(--champagne); border: 0; margin: 0 0 20px;
+}
