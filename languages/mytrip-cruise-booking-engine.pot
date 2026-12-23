@@ -1,0 +1,4545 @@
+# Copyright (C) 2026 MyTrip.AI
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MyTrip.AI Cruise Booking Engine 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mytrip-cruise-booking-engine\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: MyTrip.AI <support@mytrip.ai>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-02T19:54:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: cruisepress pot-extract (token-based)\n"
+"X-Domain: mytrip-cruise-booking-engine\n"
+
+#. Plugin Name of the plugin
+#: mytrip-cruise-booking-engine.php
+msgid "MyTrip.AI Cruise Booking Engine"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: mytrip-cruise-booking-engine.php
+msgid "https://mytrip.ai/cruise-booking-engine/"
+msgstr ""
+
+#. Description of the plugin
+#: mytrip-cruise-booking-engine.php
+msgid "Cruise booking engine for WordPress — sell your own cruises standalone, or connect the Galapagos GDS. Real-time availability, search, vessel pages, cabin selection, and reservation forms."
+msgstr ""
+
+#. Author of the plugin
+#: mytrip-cruise-booking-engine.php
+msgid "MyTrip.AI"
+msgstr ""
+
+#. Author URI of the plugin
+#: mytrip-cruise-booking-engine.php
+msgid "https://mytrip.ai/"
+msgstr ""
+
+#: inc/submit-request.php:8
+msgid "Security check failed"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:42
+#: src/Admin/AvailabilityPage.php:176
+msgid "Availability for GDS vessels is managed on the reseller."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:52
+#: src/Admin/BoatsPage.php:161
+#: src/Admin/FixedDatesPage.php:42
+#: src/Admin/ItineraryPage.php:48
+msgid "Vessel not found or not owned by your agency."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:79
+msgid "MyTrip.AI · Availability"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:82
+msgid "Availability for %s"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:83
+msgid "Add, edit or remove departure dates and the spaces available per date."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:85
+#: src/Admin/ItineraryPage.php:235
+msgid "Itineraries"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:86
+#: src/Admin/ItineraryPage.php:242
+msgid "Back to vessels"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:95
+msgid "Month from"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:96
+msgid "Month to"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:97
+msgid "Show"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:106
+msgid "This vessel has no itineraries yet. Add one before setting availability."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:108
+#: src/Admin/FixedDatesPage.php:159
+msgid "Add an itinerary"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:118
+msgid "Departures & availability"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:122
+msgid "Vessel capacity: %d. \"Available\" is the spaces still open for each departure."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:126
+msgid "Mark as checked"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:134
+#: src/Admin/FixedDatesPage.php:247
+msgid "Departure date"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:135
+#: src/Admin/BoatsPage.php:333
+#: src/Admin/FixedDatesPage.php:88
+#: src/Admin/ItineraryPage.php:86
+#: src/Frontend/NextDeparturesShortcode.php:1553
+#: src/Frontend/NextDeparturesShortcode.php:1768
+#: templates/shortcodes/boat/next-departures.php:119
+#: templates/shortcodes/search-engine/search-results-cards.php:100
+#: templates/shortcodes/search-engine/search-results.php:89
+msgid "Itinerary"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:136
+msgid "Available"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:137
+#: src/Frontend/NextDeparturesShortcode.php:1555
+#: src/Frontend/NextDeparturesShortcode.php:1770
+#: templates/shortcodes/boat/next-departures.php:121
+#: templates/shortcodes/search-engine/search-results-cards.php:102
+#: templates/shortcodes/search-engine/search-results.php:91
+msgid "Price"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:143
+#: src/Admin/FixedDatesPage.php:118
+msgid "Add date"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:149
+#: src/Admin/InstallWizard.php:751
+msgid "Back"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:150
+msgid "Save availability"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:162
+#: src/Admin/AvailabilityPage.php:205
+#: src/Admin/FixedDatesPage.php:191
+#: src/Admin/ItineraryPage.php:164
+#: src/Admin/ItineraryPage.php:333
+msgid "Unauthorized."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:171
+#: src/Admin/AvailabilityPage.php:212
+#: src/Admin/FixedDatesPage.php:200
+#: src/Admin/ItineraryPage.php:173
+#: src/Admin/ItineraryPage.php:340
+msgid "Invalid request."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:196
+#: src/Admin/FixedDatesPage.php:223
+#: src/Admin/ItineraryPage.php:210
+msgid "Save failed."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:244
+msgid "Not checked yet"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:249
+msgid "Last revision: %s"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:268
+#: src/Admin/BoatsPage.php:612
+#: src/Admin/FixedDatesPage.php:249
+#: src/Admin/ItineraryPage.php:408
+#: src/Admin/MetaBox.php:782
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:269
+#: src/Admin/FixedDatesPage.php:250
+#: src/Admin/ItineraryPage.php:410
+msgid "Saving…"
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:270
+msgid "Availability saved."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:271
+msgid "Marked as checked."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:272
+msgid "Every date needs an itinerary and a valid date."
+msgstr ""
+
+#: src/Admin/AvailabilityPage.php:273
+msgid "Something went wrong."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:131
+#: src/Admin/BoatsPage.php:132
+msgid "My Vessels"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:142
+#: src/Admin/BoatsPage.php:771
+#: src/Admin/BoatsPage.php:819
+#: src/Admin/CruiseLinesPage.php:74
+#: src/Admin/InstallWizard.php:811
+#: src/Admin/InstallWizard.php:896
+#: src/Admin/InstallWizard.php:930
+#: src/Admin/InstallWizard.php:981
+#: src/Admin/InstallWizard.php:1002
+msgid "You do not have permission."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:156
+msgid "Vessels"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:157
+msgid "Vessel not found"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:207
+msgid "You have not created any vessels yet — add your first one to publish it to the GDS."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:210
+msgid "%d vessel in your fleet."
+msgid_plural "%d vessels in your fleet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/BoatsPage.php:216
+#: src/Admin/BoatsPage.php:754
+msgid "Your Fleet"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:219
+#: src/Admin/BoatsPage.php:362
+msgid "Add new vessel"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:238
+msgid "No vessels yet"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:239
+msgid "Use “Add new vessel” to register your first vessel. It will appear in the GDS, owned by your agency."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:240
+msgid "Add your first vessel"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:282
+msgid "(no name)"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:284
+#: src/Admin/WidgetyCruisesPage.php:159
+#: src/Admin/WidgetyCruisesPage.php:580
+msgid "Draft"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:286
+msgid "Live"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:292
+msgid "Code"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:295
+#: src/Admin/GalapagosCruisesPage.php:136
+msgid "Capacity"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:298
+#: templates/shortcodes/search-engine/search-results-cards.php:86
+msgid "From"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:300
+msgid "Updated"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:323
+msgid "Live in search"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:325
+msgid "Not bookable yet — add an itinerary"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:327
+msgid "Not bookable yet — set availability"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:332
+#: src/Admin/ItineraryPage.php:274
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:335
+#: src/Frontend/Widgety/CruisePricingShortcode.php:266
+#: templates/shortcodes/search-engine/search-results-cards.php:99
+#: templates/shortcodes/search-engine/search-results.php:90
+msgid "Availability"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:337
+#: src/Admin/FixedDatesPage.php:175
+#: src/Admin/ItineraryPage.php:271
+#: src/Admin/ItineraryPage.php:275
+msgid "Fixed dates"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:338
+msgid "Delete this vessel? This cannot be undone."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:338
+#: src/Admin/ItineraryPage.php:276
+#: src/Admin/WidgetyCruisesPage.php:160
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:362
+#: src/Admin/ItineraryPage.php:92
+msgid "Edit vessel"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:365
+msgid "Editing #%1$d — %2$s"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:366
+msgid "Fill in your vessel details. Required: Name. Everything else is optional and can be edited later."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:371
+#: src/Admin/FixedDatesPage.php:89
+#: src/Admin/FixedDatesPage.php:151
+#: src/Admin/ItineraryPage.php:93
+msgid "Back to list"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:417
+#: src/Admin/FixedDatesPage.php:123
+#: src/Admin/GalapagosCruisesPage.php:200
+#: src/Admin/ItineraryPage.php:151
+#: templates/shortcodes/search-engine/search-results-cards.php:227
+#: templates/shortcodes/search-engine/search-results.php:230
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:421
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:421
+msgid "Create vessel"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:449
+msgid "Photo"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:453
+#: src/Admin/BoatsPage.php:510
+msgid "Banner"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:457
+#: src/Admin/BoatsPage.php:545
+#: src/Admin/RequestsPage.php:244
+msgid "Cabins"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:472
+msgid "Main photo"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:473
+msgid "Used in listings and search results. Upload a JPG/PNG/WEBP up to 10 MB."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:480
+msgid "No photo yet"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:487
+#: src/Admin/BoatsPage.php:525
+msgid "Click to choose a file"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:493
+#: src/Admin/BoatsPage.php:531
+msgid "Caption"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:511
+msgid "Wide hero image shown at the top of the vessel page. Upload a JPG/PNG/WEBP up to 10 MB."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:518
+msgid "No banner yet"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:546
+msgid "Saving the vessel will REPLACE existing cabins with the rows below. Remove a row to drop that cabin."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:548
+msgid "Add cabin"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:573
+msgid "Remove cabin"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:579
+msgid "Cabin name"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:580
+msgid "e.g. Master Suite"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:584
+#: src/Admin/InstallWizard.php:377
+#: src/Admin/ItineraryPage.php:407
+#: src/Admin/SettingsPage.php:2059
+msgid "Description"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:585
+msgid "Short description shown to guests"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:589
+msgid "Single supplement (USD)"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:597
+msgid "Allow extra bed"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:602
+msgid "Cabin photo"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:611
+msgid "Choose photo"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:647
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:672
+msgid "MyTrip.AI · My Vessels"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:727
+msgid "This vessel is live in search."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:732
+msgid "This vessel is not bookable yet. Step 1 of 2: add an itinerary, then set availability dates."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:734
+#: src/Admin/ItineraryPage.php:241
+#: src/Admin/ItineraryPage.php:254
+msgid "Add itinerary"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:737
+msgid "Almost there. Step 2 of 2: set availability dates and spaces so this vessel appears in search."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:739
+msgid "Set availability"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:755
+msgid "Finish the Install Wizard first to register your agency."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:756
+msgid "Open Install Wizard"
+msgstr ""
+
+#: src/Admin/BoatsPage.php:759
+msgid "API credentials are not configured. Run the Install Wizard, then come back."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:800
+msgid "Unknown error."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:810
+msgid "Vessel updated."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:811
+msgid "Vessel created."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:825
+msgid "Missing vessel id."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:834
+msgid "Could not delete vessel."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:837
+msgid "Vessel #%d deleted."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:947
+msgid "Image upload error code %d."
+msgstr ""
+
+#: src/Admin/BoatsPage.php:956
+msgid "Image exceeds 10 MB."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:63
+#: src/Admin/CruiseLinesPage.php:64
+#: src/Admin/CruiseLinesPage.php:388
+msgid "Galapagos Cruise Lines"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:93
+msgid "API credentials are not configured. Complete the Install Wizard first."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:139
+msgid "Forbidden."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:147
+msgid "Missing line_id."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:152
+msgid "API credentials missing."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:169
+msgid "Cruise line not found in catalog."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:205
+msgid "Could not activate this cruise line."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:215
+msgid "Could not deactivate this cruise line."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:240
+msgid "Unable to fetch cruise lines."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:246
+msgid "Unexpected catalog response."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:387
+msgid "Catalog"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:390
+msgid "Toggle a cruise line on to add it to your agency account, off to remove it. Your cruise line provider confirms each change."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:395
+msgid "Refresh catalog"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:409
+msgid "Assigned"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:414
+msgid "Demo"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:419
+msgid "Available to add"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:423
+msgid "Total in catalog"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:427
+msgid "Filter by name…"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:440
+msgid "No cruise lines available yet."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:450
+msgid "Changes save automatically."
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:495
+msgid "ACTIVE"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:498
+msgid "DEMO"
+msgstr ""
+
+#: src/Admin/CruiseLinesPage.php:505
+msgid "%d vessel"
+msgid_plural "%d vessels"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/FixedDatesPage.php:81
+#: src/Admin/FixedDatesPage.php:145
+msgid "MyTrip.AI · Fixed dates"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:82
+#: src/Admin/FixedDatesPage.php:146
+msgid "Fixed departure dates"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:85
+msgid "Dates & prices for #%1$d — %2$s"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:99
+msgid "This vessel has no itinerary yet. Add a tour before setting fixed departure dates."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:101
+msgid "Set up the itinerary"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:110
+msgid "Departures"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:114
+msgid "Each date is sold as a whole-unit departure with %d available spaces (the vessel capacity). Saving replaces the existing dates."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:124
+msgid "Save fixed dates"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:149
+msgid "Choose an itinerary for #%1$d — %2$s"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:157
+msgid "This vessel has no itineraries yet. Add one before setting fixed departure dates."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:161
+msgid "Pick an itinerary"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:162
+msgid "Fixed dates are managed per itinerary. Choose which one to edit."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:167
+#: src/Admin/ItineraryPage.php:261
+msgid "Untitled itinerary"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:174
+#: src/Admin/ItineraryPage.php:116
+#: src/Admin/ItineraryPage.php:270
+msgid "Days"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:178
+msgid "Manage dates"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:248
+msgid "Price (adult)"
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:251
+msgid "Fixed dates saved."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:252
+msgid "Add at least one date with a price greater than 0."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:253
+msgid "Every row needs a date and a price greater than 0."
+msgstr ""
+
+#: src/Admin/FixedDatesPage.php:254
+msgid "Duplicate dates are not allowed."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:100
+#: src/Admin/GalapagosCruisesPage.php:101
+#: src/Admin/GalapagosCruisesPage.php:112
+msgid "Galapagos Cruises"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:113
+msgid "Manage price adjustments for all available vessels. Click \"Edit Prices\" to configure percentage markups and discounts per vessel."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:117
+msgid "Loading vessels..."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:133
+#: src/Admin/SettingsPage.php:1554
+msgid "Vessel Name"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:134
+msgid "Vessel ID"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:135
+msgid "Category"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:137
+msgid "Rack Rate %"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:138
+msgid "Promo % Off"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:139
+msgid "Money Off %"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:140
+msgid "Other %"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:141
+msgid "Active"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:142
+#: src/Frontend/NextDeparturesShortcode.php:1557
+#: src/Frontend/NextDeparturesShortcode.php:1772
+#: templates/shortcodes/boat/next-departures.php:123
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:155
+msgid "Edit Price Adjustments"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:156
+msgid "Close"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:164
+msgid "Rack / Season Price Discount (%)"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:165
+msgid "Discount applied to all departures with Rack or Season pricing (no active promotion)."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:173
+msgid "Percentage-Off Promotion Discount (%)"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:174
+msgid "Discount applied to departures with \"X% Off\" type promotions."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:182
+msgid "Money-Off Promotion Discount (%)"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:183
+msgid "Discount applied to departures with \"$X Off\" type promotions."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:191
+msgid "Other Promotions Discount (%)"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:192
+msgid "Discount applied to departures with other promotion types (Early Bird, Last Minute, etc)."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:202
+msgid "Save Changes"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:215
+#: src/Admin/GalapagosCruisesPage.php:255
+#: src/Admin/GalapagosCruisesPage.php:288
+#: src/Admin/GalapagosCruisesPage.php:363
+#: src/Admin/GalapagosCruisesPage.php:828
+#: src/Admin/GalapagosCruisesPage.php:891
+#: src/Admin/SettingsPage.php:2718
+#: src/Admin/SettingsPage.php:3078
+#: src/Admin/SettingsPage.php:3754
+#: src/Admin/SettingsPage.php:3912
+msgid "Security check failed."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:220
+#: src/Admin/GalapagosCruisesPage.php:260
+#: src/Admin/GalapagosCruisesPage.php:293
+#: src/Admin/GalapagosCruisesPage.php:368
+#: src/Admin/GalapagosCruisesPage.php:833
+#: src/Admin/GalapagosCruisesPage.php:896
+#: src/Admin/MetaBox.php:287
+#: src/Admin/MetaBox.php:801
+#: src/Admin/MetaBox.php:859
+#: src/Admin/MetaBox.php:908
+#: src/Admin/SettingsPage.php:2724
+#: src/Admin/SettingsPage.php:3032
+#: src/Admin/SettingsPage.php:3085
+#: src/Admin/SettingsPage.php:3749
+#: src/Admin/SettingsPage.php:3917
+#: src/Admin/WidgetyCruisesPage.php:258
+#: src/Admin/WidgetyCruisesPage.php:324
+#: src/Admin/WidgetyCruisesPage.php:600
+#: src/Admin/WidgetyCruisesPage.php:614
+msgid "Insufficient permissions."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:227
+msgid "Failed to fetch vessels from VoyagePort API."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:267
+#: src/Admin/GalapagosCruisesPage.php:301
+#: src/Admin/GalapagosCruisesPage.php:375
+msgid "Vessel ID is required."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:280
+msgid "Vessel activated."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:281
+msgid "Vessel deactivated."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:312
+msgid "Rack rate must be between 0 and 999."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:316
+msgid "Promotion percentage must be between 0 and 100."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:320
+msgid "Promotion fixed amount must be between 0 and 99999."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:324
+msgid "Other discount must be between 0 and 100."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:345
+msgid "Failed to save price adjustments."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:350
+msgid "Price adjustments saved successfully."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:664
+msgid "% Off"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:665
+msgid "$ Off"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:666
+msgid "Free Flight Ticket"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:667
+msgid "2x1"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:668
+msgid "Free Upgrade"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:669
+msgid "Early Bird"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:670
+msgid "Last Minute"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:671
+msgid "Custom Label"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:844
+#: src/Admin/GalapagosCruisesPage.php:903
+msgid "Departure key is required."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:850
+msgid "Invalid promotion type."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:878
+msgid "Departure promotion saved."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:941
+#: src/Admin/WidgetyCruisesPage.php:666
+msgid "Loading..."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:942
+#: src/Frontend/NextDeparturesShortcode.php:1669
+#: templates/shortcodes/search-engine/search-results-cards.php:307
+#: templates/shortcodes/search-engine/search-results.php:312
+msgid "Saving..."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:943
+msgid "Saved!"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:944
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:945
+msgid "No vessels found. Please check your API credentials in the settings."
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:946
+msgid "Total Vessels:"
+msgstr ""
+
+#: src/Admin/GalapagosCruisesPage.php:947
+msgid "You have unsaved changes. Are you sure you want to close?"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:65
+#: src/Admin/InstallWizard.php:66
+#: src/Admin/InstallWizard.php:411
+msgid "Install Wizard"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:120
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:141
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:144
+msgid "Setup complete."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:162
+msgid "Could not register the agency: %s"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:163
+msgid "Could not save. Review the form and try again."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:204
+msgid "Your API credentials (save these now — password is shown only once):"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:205
+msgid "Email:"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:206
+msgid "Password:"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:213
+msgid "Cruise lines assigned: %s"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:256
+msgid "You’re all set — your booking engine is live."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:257
+msgid "Almost there — a couple of steps remain."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:260
+msgid "Search form placed on your site"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:263
+msgid "At least one bookable vessel (itinerary + availability)"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:270
+msgid "Create your first vessel"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:273
+msgid "View Search Results page"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:333
+msgid "Need help? Read the documentation"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:334
+msgid "Setup, shortcodes and every setting are documented inside the plugin."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:335
+msgid "Open Documentation"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:345
+#: src/Admin/SettingsPage.php:2130
+msgid "Internal form configuration ID. Leave the default unless instructed otherwise."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:346
+#: src/Admin/SettingsPage.php:2131
+msgid "Maximum number of cabins a visitor can request in one search."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:347
+msgid "Display the advanced filters button (category, type, length). Set to \"false\" to hide. Overridden by the global \"Hide filters button\" setting if enabled."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:348
+#: src/Admin/SettingsPage.php:2133
+msgid "Submit the search via AJAX instead of a full page navigation. Set to \"1\" to enable."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:349
+msgid "Form layout. Use \"vertical\" (default, fields stacked) or \"horizontal\" (fields inline — recommended for headers/hero sections)."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:350
+msgid "Restrict the search to a single vessel by ID (e.g. \"16\") or name (e.g. \"Alya\"). Leave empty to search all vessels. Great for a form placed on one vessel's page."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:354
+msgid "One more step: add the search form to your site"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:356
+msgid "The wizard created the Search Results page, but visitors need a search form to land on it. Place the following shortcode on your home page (or any page, header, or sidebar widget):"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:365
+msgid "When submitted, the form will send visitors to your Search Results page: %s"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:372
+msgid "Available parameters"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:375
+#: src/Admin/SettingsPage.php:2057
+msgid "Parameter"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:376
+#: src/Admin/SettingsPage.php:2058
+msgid "Default"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:389
+msgid "Example with custom parameters:"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:391
+msgid "Example limited to a single vessel:"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:401
+#: src/Admin/InstallWizard.php:789
+msgid "How will you source your cruises?"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:402
+msgid "Tell us about your company"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:403
+msgid "Match your brand colors"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:404
+msgid "Wire up your booking pages"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:410
+#: src/Admin/SettingsPage.php:76
+#: src/Admin/SettingsPage.php:77
+#: src/Admin/SettingsPage.php:1249
+msgid "MyTrip.AI Cruise Booking Engine"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:425
+msgid "Source"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:426
+msgid "Company"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:427
+msgid "Colors"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:428
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:450
+msgid "Step"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:472
+msgid "Company information"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:473
+msgid "Used in customer emails and the booking footer."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:477
+msgid "Company Name"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:478
+msgid "Contact Email"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:479
+msgid "Phone"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:480
+msgid "Mobile"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:481
+msgid "Address"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:482
+msgid "Website"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:524
+msgid "Ocean"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:525
+msgid "Galápagos"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:526
+msgid "Sunset"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:527
+msgid "Coral Reef"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:528
+msgid "Midnight"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:529
+msgid "Sand"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:533
+msgid "Choose a color palette"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:534
+msgid "Pick a ready-made palette — it sets all your brand colors at once. You can fine-tune them below."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:556
+msgid "Brand colors"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:557
+msgid "These five colors propagate to forms, search results, itineraries, and booking buttons. A palette above fills them for you, or set each one here."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:560
+msgid "Primary"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:561
+msgid "Secondary"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:562
+msgid "Accent"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:563
+msgid "Text"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:564
+msgid "Background"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:587
+msgid "Apply these colors to forms, search results, itinerary, and cabin sections"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:594
+msgid "Advanced: use colors detected from your website"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:597
+msgid "Click a swatch to apply it to the brand color field you last focused above."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:598
+msgid "Re-scan site"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:600
+msgid "Scanning live homepage…"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:617
+msgid "Scanning…"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:641
+msgid "Search Results & Vessel Details"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:642
+msgid "Your booking engine needs these two pages. Keep “Create new” selected and the wizard builds them for you with the right content (recommended), or switch to “Use existing” to point at a page you already have."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:649
+msgid "Elementor %s detected — your Search Results and Vessel Details pages will be created as editable Elementor templates. The HTML preview below is the fallback used if Elementor is later deactivated."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:657
+msgid "Search Results page"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:658
+msgid "Search Results"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:666
+msgid "Vessel Details page"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:667
+msgid "Vessel Details"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:679
+msgid "Search form"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:680
+msgid "Visitors need a search form to start. Let the wizard place it for you — no shortcode to copy or paste."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:681
+msgid "Create a page with the search form (recommended)"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:683
+#: src/Admin/InstallWizard.php:727
+msgid "Page title"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:684
+#: src/Admin/InstallWizard.php:1079
+msgid "Find a Cruise"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:686
+msgid "Set this page as my site's home page"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:688
+msgid "Your site already has a static home page; leave this unchecked to keep it."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:708
+msgid "Use existing"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:709
+msgid "Create new"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:716
+msgid "— Select a page —"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:721
+msgid "The wizard will use this page as-is — make sure it displays this section. Nothing on it is changed."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:726
+msgid "A new page “%s” will be created for you with the required content — nothing else to do."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:730
+msgid "Advanced: page content (shortcodes)"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:755
+msgid "Finish setup"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:755
+msgid "Continue"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:770
+msgid "Galapagos Demo Boats"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:771
+msgid "Sell Galapagos Demo Boats through the reseller network. Choosing this creates an account on reseller.voyageport.com and registers your agency automatically in the next step."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:774
+msgid "My own cruises"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:775
+msgid "List and sell only the cruises you manage yourself. No reseller account is created."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:778
+msgid "Both"
+msgstr ""
+
+#: src/Admin/InstallWizard.php:779
+msgid "Combine your own cruises with Galapagos Demo Boats sold through the reseller network. Registers your reseller agency AND lets you add your own vessels."
+msgstr ""
+
+#: src/Admin/InstallWizard.php:790
+msgid "This decides which setup steps you see next. You can change it later in Settings."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:85
+msgid "MyTrip.AI · Itinerary"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:89
+msgid "Tour & day-by-day plan for #%1$d — %2$s"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:103
+#: src/Admin/SettingsPage.php:2441
+msgid "Tour"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:112
+msgid "Tour name"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:120
+msgid "Departure destination"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:126
+msgid "Arrival destination"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:132
+msgid "Map embed code (optional)"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:142
+msgid "Itinerary days"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:143
+msgid "One destination + description per day. Saving replaces the existing itinerary."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:144
+msgid "Add day"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:152
+msgid "Save itinerary"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:234
+msgid "MyTrip.AI · Itineraries"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:238
+msgid "Itineraries for #%1$d — %2$s"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:252
+msgid "No itineraries yet"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:253
+msgid "Create your first itinerary, then add its fixed departure dates."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:297
+msgid "Delete this itinerary and all its fixed dates? This cannot be undone."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:298
+msgid "Could not delete the itinerary."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:345
+msgid "Multiple itineraries are managed on the reseller for GDS vessels."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:350
+msgid "Delete failed."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:371
+#: src/Admin/ItineraryPage.php:409
+#: src/Admin/SettingsPage.php:603
+msgid "— Select —"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:388
+msgid "e.g. Baltra Airport"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:405
+msgid "Day"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:406
+msgid "Destination"
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:411
+msgid "Itinerary saved."
+msgstr ""
+
+#: src/Admin/ItineraryPage.php:412
+msgid "Tour name, days and both destinations are required."
+msgstr ""
+
+#: src/Admin/MetaBox.php:55
+msgid "Cruise Vessel & Tour"
+msgstr ""
+
+#: src/Admin/MetaBox.php:81
+#: src/Admin/SettingsPage.php:2797
+msgid "Widgety Integration"
+msgstr ""
+
+#: src/Admin/MetaBox.php:94
+msgid "Pick which vessel this page's cruise shortcodes (details, cabins, itinerary, etc.) should show. Lists your own vessels, or Galapagos GDS vessels when connected. Leave empty to use the vessel from the visitor's search."
+msgstr ""
+
+#: src/Admin/MetaBox.php:132
+msgid "Get Vessel Information:"
+msgstr ""
+
+#: src/Admin/MetaBox.php:134
+msgid "Select one vessel..."
+msgstr ""
+
+#: src/Admin/MetaBox.php:170
+msgid "GDS"
+msgstr ""
+
+#: src/Admin/MetaBox.php:173
+msgid "Local"
+msgstr ""
+
+#: src/Admin/MetaBox.php:190
+msgid "Get Tour Information:"
+msgstr ""
+
+#: src/Admin/MetaBox.php:192
+#: src/Admin/MetaBox.php:300
+msgid "Select one tour (Optional)"
+msgstr ""
+
+#: src/Admin/MetaBox.php:512
+msgid "Select Banner Image"
+msgstr ""
+
+#: src/Admin/MetaBox.php:514
+msgid "Use this image"
+msgstr ""
+
+#: src/Admin/MetaBox.php:527
+#: src/Admin/MetaBox.php:779
+msgid "Change Image"
+msgstr ""
+
+#: src/Admin/MetaBox.php:538
+#: src/Admin/MetaBox.php:779
+msgid "Select Image"
+msgstr ""
+
+#: src/Admin/MetaBox.php:719
+#: src/Admin/WidgetyCruisesPage.php:205
+msgid "Operator"
+msgstr ""
+
+#: src/Admin/MetaBox.php:722
+msgid "Select Operator..."
+msgstr ""
+
+#: src/Admin/MetaBox.php:734
+#: src/Admin/WidgetyCruisesPage.php:90
+#: src/Admin/WidgetyCruisesPage.php:204
+msgid "Ship"
+msgstr ""
+
+#: src/Admin/MetaBox.php:737
+msgid "Select Ship..."
+msgstr ""
+
+#: src/Admin/MetaBox.php:749
+msgid "Cruise"
+msgstr ""
+
+#: src/Admin/MetaBox.php:752
+msgid "Select Cruise..."
+msgstr ""
+
+#: src/Admin/MetaBox.php:763
+msgid "Select an operator, ship, and cruise from Widgety."
+msgstr ""
+
+#: src/Admin/MetaBox.php:770
+msgid "Banner Image"
+msgstr ""
+
+#: src/Admin/MetaBox.php:786
+msgid "Select a banner image for this cruise."
+msgstr ""
+
+#: src/Admin/MetaBox.php:808
+#: src/Admin/MetaBox.php:871
+#: src/Admin/SettingsPage.php:3210
+#: src/Admin/SettingsPage.php:3926
+#: src/Admin/WidgetyCruisesPage.php:266
+#: src/Admin/WidgetyCruisesPage.php:338
+msgid "Widgety credentials not configured."
+msgstr ""
+
+#: src/Admin/MetaBox.php:838
+#: src/Admin/WidgetyCruisesPage.php:295
+#: src/Admin/WidgetyCruisesPage.php:364
+msgid "Invalid response from Widgety API."
+msgstr ""
+
+#: src/Admin/MetaBox.php:863
+msgid "Operator ID is required."
+msgstr ""
+
+#: src/Admin/MetaBox.php:878
+msgid "Please reload the page and try again."
+msgstr ""
+
+#: src/Admin/MetaBox.php:912
+msgid "Operator ID and Ship ID are required."
+msgstr ""
+
+#: src/Admin/MetaBox.php:947
+msgid "Invalid JSON response from VoyagePort API."
+msgstr ""
+
+#: src/Admin/MetaBox.php:952
+msgid "Invalid response from VoyagePort API - no ships data."
+msgstr ""
+
+#: src/Admin/RequestsPage.php:140
+#: src/Admin/RequestsPage.php:141
+#: src/Admin/RequestsPage.php:200
+msgid "Inquiries & Reservations"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:202
+msgid "All"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:203
+msgid "Inquiries"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:204
+msgid "Reservations"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:208
+msgid "%d record"
+msgid_plural "%d records"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/RequestsPage.php:211
+msgid "Date"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:212
+msgid "Type"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:213
+msgid "Client"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:214
+msgid "Vessel / Tour"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:215
+#: templates/shortcodes/search-engine/search-results-cards.php:98
+msgid "Departure"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:216
+msgid "Guests"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:217
+msgid "Total"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:218
+msgid "Status"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:219
+msgid "Details"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:223
+msgid "No records yet."
+msgstr ""
+
+#: src/Admin/RequestsPage.php:228
+msgid "Reservation"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:229
+msgid "Inquiry"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:240
+msgid "view"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:242
+msgid "Nationality"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:243
+msgid "Agency"
+msgstr ""
+
+#: src/Admin/RequestsPage.php:245
+#: src/Admin/SettingsPage.php:1560
+msgid "Comments"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:62
+#: src/Admin/SettingsPage.php:63
+msgid "MyTrip"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:91
+#: src/Admin/SettingsPage.php:1321
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:92
+msgid "Configure API credentials and pages."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:96
+msgid "API User Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:97
+msgid "API Key"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:98
+msgid "API Password"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:99
+msgid "Results Page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:100
+msgid "Vessel Details Page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:101
+msgid "Thank You Page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:102
+msgid "Prices and Policies Text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:103
+msgid "Reserve Button Label"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:104
+msgid "Inquire Button Label"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:105
+msgid "Select Button Label"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:106
+msgid "Send Inquire Button Label"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:107
+msgid "Submit Reserve Button Label"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:114
+msgid "Search Results Layout"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:137
+msgid "Form Color Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:138
+msgid "Customize the colors of search form elements to match your website design."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:142
+msgid "Form Border Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:143
+msgid "Form Focus Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:144
+msgid "Button Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:145
+msgid "Button Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:146
+msgid "Button Hover Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:147
+msgid "Button Hover Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:148
+msgid "Form Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Form Label Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:150
+msgid "Form Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:171
+msgid "Form Field Requirements"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:172
+msgid "Configure which form fields are required for booking forms."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:176
+msgid "Email Address Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:177
+msgid "First Name Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:178
+msgid "Last Name Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:179
+msgid "Show Agency Name Field"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:180
+msgid "Agency Name Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:181
+msgid "Nationality Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:182
+msgid "Phone Number Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:183
+msgid "Address Required"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:184
+msgid "Guests by Cabin Section Expanded by Default"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:185
+msgid "Collect passport number, passport country and date of birth from each passenger"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:206
+msgid "Email Configuration"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:207
+msgid "Configure email recipients and templates for inquiries and reservations."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:212
+msgid "Button Visibility"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:213
+msgid "Control which buttons are displayed on the cabin booking forms."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:217
+msgid "Inquire Form - To Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:218
+msgid "Inquire Form - CC Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:219
+msgid "Inquire Form - Reply-To Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:220
+msgid "Reserve Form - To Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:221
+msgid "Reserve Form - CC Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:222
+msgid "Reserve Form - Reply-To Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:223
+msgid "Inquire Response Template"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:224
+msgid "Reserve Response Template"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:229
+msgid "Show Inquire Button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:230
+msgid "Show Reserve Button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:231
+msgid "Show Back Button"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:232
+msgid "Hide All Prices"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:233
+msgid "Hide Filters Button in Search Form"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:270
+msgid "Inquire Form - Client Email Subject"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:271
+msgid "Reserve Form - Client Email Subject"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:307
+msgid "Search Results Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:308
+msgid "Customize colors for search results and vessel listings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:312
+msgid "Vessel Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:313
+msgid "Vessel Border Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:314
+msgid "Vessel Title Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:315
+msgid "Vessel Title Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:316
+msgid "Vessel Description Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:317
+#: src/Admin/SettingsPage.php:406
+msgid "Price Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:318
+#: src/Admin/SettingsPage.php:405
+msgid "Price Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:319
+msgid "Price Label Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:320
+msgid "Price Tables Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:321
+msgid "Departures Header Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:322
+msgid "Departures Header Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:323
+msgid "Departures Row Hover Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:324
+msgid "Departures Border Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:325
+msgid "Select Button Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:326
+msgid "Select Button Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:327
+msgid "Select Button Hover Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:328
+msgid "Select Button Hover Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:349
+#: src/Admin/SettingsPage.php:1258
+msgid "Itinerary Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:350
+msgid "Customize colors for vessel itinerary displays."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:354
+msgid "Day Header Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:355
+msgid "Day Header Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:356
+msgid "AM Label Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:357
+msgid "AM Label Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:358
+msgid "PM Label Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:359
+msgid "PM Label Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:360
+msgid "Content Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:361
+msgid "Content Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:362
+msgid "Border Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:363
+msgid "Location Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:364
+msgid "Tab Button Normal Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:365
+msgid "Tab Button Normal Text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:366
+msgid "Tab Button Hover Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:367
+msgid "Tab Button Hover Text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:368
+msgid "Tab Button Active Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:369
+msgid "Tab Button Active Text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:370
+msgid "Tab Button Active Border"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:392
+msgid "Vessel Details Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:393
+msgid "Customize colors for cabin cards and vessel detail elements."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:398
+#: src/Admin/SettingsPage.php:1259
+msgid "Cabin Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:399
+msgid "Customize colors for cabin cards, headers, prices, and selection states."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:403
+msgid "Cabin Header Background"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:404
+msgid "Cabin Header Text"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:407
+msgid "Cabin Card Border"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:408
+msgid "Selection Hover Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:409
+msgid "Policies Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:410
+msgid "Reserve Button Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:411
+msgid "Reserve Button Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:412
+msgid "Reserve Button Hover Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:413
+msgid "Reserve Button Hover Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:414
+msgid "Inquire Button Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:415
+msgid "Inquire Button Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:416
+msgid "Inquire Button Hover Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:417
+msgid "Inquire Button Hover Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:418
+msgid "Back Button Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:419
+msgid "Back Button Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:420
+msgid "Back Button Hover Background Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:421
+msgid "Back Button Hover Text Color"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:442
+msgid "Widgety Configuration"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:443
+msgid "Configure Widgety integration settings for your booking engine."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:447
+msgid "Widgety Token"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:448
+msgid "Widgety App ID"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:468
+msgid "Automatic Cruise Creation"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:469
+msgid "Configure automatic cruise post creation settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:479
+msgid "Post Type"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:492
+msgid "Template Page"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:500
+msgid "Tour Regions Filter"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:501
+msgid "Select which regions to include when creating automatic cruises. Click \"Refresh Regions\" to fetch available regions from selected operators and ships."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:519
+msgid "Widgety Operators List"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:520
+msgid "Select ships from each operator for automatic cruise creation."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:539
+msgid "Meta Box Post Types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:540
+msgid "Configure which post types should display the GDS and Widgety meta boxes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:550
+msgid "Enable Widgety & GDS Meta Boxes for Post Types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:573
+msgid "Enter a valid email address. Multiple emails can be separated by commas."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:589
+msgid "Subject line for the confirmation email sent to the client. Leave blank to use the default."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:590
+msgid "Available variables:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:592
+msgid "Default:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:612
+msgid "Default (Table Layout)"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:613
+msgid "Cards Layout"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:627
+msgid "Text displayed at the bottom of cabin selection. Use HTML if needed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:640
+msgid "Enable/Disable"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:800
+msgid "Default: %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1082
+msgid "Processing cruises..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1084
+msgid "Created:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1091
+#: src/Admin/SettingsPage.php:1128
+#: src/Admin/SettingsPage.php:1142
+#: src/Admin/SettingsPage.php:1155
+#: src/Admin/SettingsPage.php:2906
+msgid "Refresh Automatic Cruises"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1095
+#: src/Admin/SettingsPage.php:1131
+msgid "cruise(s) created."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1096
+#: src/Admin/SettingsPage.php:1132
+msgid "skipped (already exist)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1097
+#: src/Admin/SettingsPage.php:1133
+msgid "deleted (no longer in API)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1098
+#: src/Admin/SettingsPage.php:1134
+msgid "with images set."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1099
+#: src/Admin/SettingsPage.php:1135
+msgid "No changes were made. All cruises are up to date."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1143
+msgid "Unknown error occurred."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1156
+msgid "Request failed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1180
+msgid "This will create new cruise posts based on the selected ships and template page. This process runs in batches and may take several minutes. Continue?"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1185
+msgid "Processing..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1186
+msgid "Initializing cruise refresh..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1207
+msgid "Fetching Regions..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1208
+msgid "Fetching unique regions from selected ships... This may take a few moments."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1218
+#: src/Admin/SettingsPage.php:1231
+#: src/Admin/SettingsPage.php:3857
+msgid "Refresh Regions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1232
+msgid "Failed to fetch regions. Please try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1253
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1254
+msgid "Form Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1255
+msgid "Email Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1256
+msgid "Form Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1257
+msgid "Search Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1260
+msgid "Widgety Options"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1261
+msgid "Post Types"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1262
+msgid "Import/Export"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1263
+#: src/Admin/SettingsPage.php:1317
+msgid "Shortcodes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1264
+#: src/Admin/SettingsPage.php:1308
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1265
+#: src/Admin/SettingsPage.php:1354
+msgid "Integrations"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1310
+msgid "Getting started"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1312
+msgid "Run the setup wizard (MyTrip.AI → Setup). Entering your company details in step 1 registers your agency automatically and creates your API credentials — no extra configuration is needed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1313
+msgid "Choose your brand colors and the pages the plugin should create in the remaining steps."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1314
+msgid "Place the search and results shortcodes on your pages (see the Shortcodes tab)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1318
+msgid "Every shortcode the plugin provides, with copy-paste examples, is listed on the Shortcodes tab."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1319
+msgid "Open the Shortcodes reference →"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1322
+msgid "The tabs above control form fields and requirements, notification emails, the color of every part of the search, results, itinerary and cabin views, Widgety options, and the custom post types the plugin registers. Import/Export saves or restores all of these settings at once."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1324
+msgid "Support"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1327
+msgid "Full documentation and support: %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1345
+msgid "Galapagos GDS only"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1346
+msgid "My own cruises only"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1347
+msgid "Galapagos GDS + my own cruises"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1356
+msgid "Current data source"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1359
+msgid "Galapagos GDS"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1360
+msgid "Galapagos GDS is an optional integration. When enabled, it connects your site to the reseller network (VoyagePort) to sell Galapagos vessels alongside your own inventory. The connection is created and configured by the setup wizard, not on this page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1362
+msgid "Local cruises"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1363
+msgid "Cruises you manage yourself need no external service — they work fully standalone, with or without the Galapagos GDS integration enabled."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1367
+msgid "To change your data source, re-run the %s."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1368
+msgid "setup wizard"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1384
+msgid "Cache Management"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1385
+msgid "Clear cached vessel data, pricing information, and other API responses."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1386
+#: src/Admin/SettingsPage.php:1409
+#: src/Admin/SettingsPage.php:1412
+msgid "Clear Plugin Cache"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1397
+msgid "Clearing Cache..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1411
+#: src/Admin/SettingsPage.php:2746
+msgid "Failed to clear cache. Please try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1424
+msgid "Save Search Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1441
+msgid "Save Form Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1458
+msgid "Save Vessel Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1475
+msgid "Save Itinerary Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1492
+msgid "Save Cabin Colors"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1509
+msgid "Save Form Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1518
+msgid "Save Email Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1523
+msgid "Available Template Variables"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1524
+msgid "Use these variables in your email templates. They will be replaced with actual values when emails are sent:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1547
+msgid "Insert Template Variables"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1551
+msgid "Customer Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1552
+msgid "Customer Email"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1553
+msgid "Agency Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1555
+msgid "Tour Name"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1556
+msgid "Departure Date"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1557
+msgid "Arrival Date"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1558
+msgid "Selected Cabins"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1559
+msgid "Total Guests"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1561
+msgid "Inquiry Date"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1566
+msgid "Guest Details"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1592
+msgid "Create your email template using the editor above. Use the template variables listed below to personalize emails."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1686
+msgid "Select post types for Widgety & GDS meta box"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1698
+msgid "Select which post types should display the Widgety & GDS meta boxes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1714
+msgid "Import/Export Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1715
+msgid "Backup your plugin settings or restore them from a previous backup."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1719
+#: src/Admin/SettingsPage.php:1723
+#: src/Admin/SettingsPage.php:1790
+msgid "Export Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1720
+msgid "Download a backup of all your plugin settings as a JSON file."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1729
+#: src/Admin/SettingsPage.php:1740
+#: src/Admin/SettingsPage.php:1859
+#: src/Admin/SettingsPage.php:1864
+msgid "Import Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1730
+msgid "Upload a JSON file to restore your plugin settings. This will overwrite your current settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1732
+msgid "Warning:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1733
+msgid "Importing settings will overwrite all current plugin settings. Make sure to export your current settings first if you want to keep them."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1759
+msgid "Exporting..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1781
+msgid "Settings exported successfully!"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1783
+msgid "Export failed: "
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1783
+#: src/Admin/SettingsPage.php:1852
+msgid "Unknown error"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1787
+msgid "Export failed: Network error"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1802
+msgid "Please select a valid JSON file."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1815
+msgid "Please select a file to import."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1819
+msgid "Are you sure you want to import these settings? This will overwrite your current configuration."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1823
+msgid "Importing..."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1847
+msgid "Settings imported successfully! The page will reload to show the updated settings."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1852
+msgid "Import failed: "
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1856
+msgid "Import failed: Network error"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1863
+msgid "Invalid JSON file. Please check the file format."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1878
+#: src/Admin/SettingsPage.php:1900
+msgid "Permission denied"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1887
+msgid "Settings contain invalid data that cannot be exported"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1912
+msgid "No settings data received"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1933
+msgid "Invalid JSON data: "
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1937
+msgid "Settings data must be an array"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:1941
+msgid "Settings imported successfully"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2005
+msgid "Shortcodes Documentation"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2006
+msgid "Complete reference for every shortcode the plugin ships with — what it does, every supported parameter, its default value, and usage examples."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2008
+msgid "Naming convention:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2009
+msgid "Every shortcode below uses the canonical \"mytrip\" prefix. Legacy \"gbe\" aliases (shown under \"Legacy aliases\" in each section) still work for backward compatibility with older sites, but should not be used in new content. Boolean parameters accept \"true\"/\"false\" or \"1\"/\"0\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2012
+msgid "Auto-detected IDs:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2013
+msgid "Most vessel/cruise shortcodes accept an explicit boat_id (or cruise_ref) attribute. When omitted, they fall back to the active search session → the current post's boat_id meta → URL query parameters, in that order."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2028
+msgid "Notes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2031
+msgid "Vessel / cruise context:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2031
+msgid "Most shortcodes that show information about a vessel or cruise accept an explicit boat_id (or cruise_ref) attribute. When omitted, they auto-detect from the active search session, the current post's meta, and finally URL query parameters."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2032
+msgid "Naming styles:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2032
+msgid "Many shortcodes are registered with both an underscore and a hyphen form (for example mytrip_boat_gallery and mytrip-boat-gallery). Both render identically — pick one and stick with it per page for readability."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2033
+msgid "Button labels:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2033
+msgid "Reserve / Inquire / Select / Submit labels rendered inside the result tables and cabin blocks come from the global options on the General tab. They are not configurable per-instance."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2034
+msgid "Caching:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2034
+msgid "Vessel and tour data is cached for performance. Cache is refreshed automatically; use the \"Clear cache\" action on the General tab to force a refresh."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2071
+msgid "No attributes — this shortcode reads its data from the current context (search session, post meta, or URL)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2077
+msgid "Examples:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2089
+msgid "Note:"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2095
+msgid "Legacy aliases (kept for backward compatibility — do not use in new content):"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2119
+msgid "Auto-detected"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2124
+msgid "Search engine"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2128
+msgid "Cruise search form (dates, cabin configuration, optional category/type/length filters). Place it on the home page, header, sidebar, or any landing page. On submit it sends visitors to the Search Results page configured in the Install Wizard."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2132
+msgid "Show the advanced filters toggle (category, type, length). Overridden by the global \"Hide filters button\" option if that is enabled."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2134
+msgid "Form layout: \"vertical\" (stacked fields, default) or \"horizontal\" (inline — recommended for headers and hero sections)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2135
+msgid "Restrict the search to a single vessel. Accepts a vessel ID (e.g. \"16\") or a vessel name (e.g. \"Alya\" — matched case-insensitively, partial names allowed). Leave empty to search every vessel. Ideal for a search form placed on one vessel's page so results only show that vessel's departures. Also accepts a comma-separated list to limit results to several vessels."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2138
+msgid "Default vertical form."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2139
+msgid "Horizontal layout — best for headers."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2140
+msgid "Compact AJAX form without the advanced filters toggle."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2141
+msgid "Search only the vessel \"Alya\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2142
+msgid "Search only the vessel with ID 16."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2144
+msgid "The vessel filter is remembered across the Search Results page and its refine controls. Custom or third-party forms can trigger the same filter by submitting a field named \"mytrip_boat\" (id or name) — the \"vessel\" attribute simply adds that field for you."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2149
+msgid "Renders the search results table for the current search (read from session and query string). This is the shortcode the Install Wizard places on the Search Results page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2151
+msgid "Enable AJAX-based pagination / sorting (no full page reloads)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2152
+msgid "Show the pagination control under the results list."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2153
+msgid "Show the sort selector (price / departure date / availability)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2154
+msgid "Show inline result filters above the table."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2155
+msgid "Number of results per page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2159
+msgid "20 results per page with inline filters."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2165
+msgid "Compact side-bar / vertical search form variant with optional price range slider. Use on vessel-detail pages and listing sidebars so visitors can refine without leaving the page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2167
+msgid "Show the min/max price range slider."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2168
+msgid "Lower bound of the price slider, in USD."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2169
+msgid "Upper bound of the price slider, in USD."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2173
+msgid "Custom price range bounds."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2181
+msgid "Vessel — content"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2185
+msgid "Renders the vessel's name as plain text. Used in hero titles and breadcrumbs."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2187
+msgid "Explicit vessel ID. Falls back to session / post meta / query string when empty."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2188
+msgid "Fetch from the VoyagePort API on cache miss. Set to \"false\" to render nothing instead."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2194
+msgid "Auto-rotating banner carousel of the vessel's hero photos."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2196
+#: src/Admin/SettingsPage.php:2215
+#: src/Admin/SettingsPage.php:2230
+#: src/Admin/SettingsPage.php:2249
+#: src/Admin/SettingsPage.php:2264
+#: src/Admin/SettingsPage.php:2273
+#: src/Admin/SettingsPage.php:2282
+#: src/Admin/SettingsPage.php:2291
+#: src/Admin/SettingsPage.php:2302
+#: src/Admin/SettingsPage.php:2314
+#: src/Admin/SettingsPage.php:2325
+#: src/Admin/SettingsPage.php:2336
+#: src/Admin/SettingsPage.php:2346
+#: src/Admin/SettingsPage.php:2375
+#: src/Admin/SettingsPage.php:2481
+#: src/Admin/SettingsPage.php:2492
+#: src/Admin/SettingsPage.php:2501
+#: src/Admin/SettingsPage.php:2510
+#: src/Admin/SettingsPage.php:2520
+#: src/Admin/SettingsPage.php:2532
+#: src/Admin/SettingsPage.php:2544
+#: src/Admin/SettingsPage.php:2559
+msgid "Explicit vessel ID."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2197
+msgid "CSS height of the banner (auto, 400px, 60vh, etc.)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2198
+msgid "Auto-advance the carousel."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2199
+msgid "Milliseconds between auto-advance transitions."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2200
+msgid "Show the dot indicators under the carousel."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2201
+msgid "Show the previous / next arrows."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2202
+msgid "Overlay the vessel name on the banner."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2203
+msgid "Overlay each photo's caption."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2207
+msgid "Fixed-height banner, no autoplay."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2213
+msgid "Rich-text description of the vessel."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2216
+msgid "Fetch from VoyagePort API on cache miss."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2217
+#: src/Admin/SettingsPage.php:2512
+msgid "Truncate to N characters. 0 disables truncation."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2218
+msgid "When truncated, render a \"Show more\" toggle."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2222
+msgid "Show only the first 300 characters with a \"Show more\" link."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2228
+msgid "Grid gallery of all the vessel's photos, with optional lightbox."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2231
+msgid "Number of columns in the grid."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2232
+msgid "Show photo captions under each thumbnail."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2233
+msgid "Open photos in a lightbox on click."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2234
+msgid "WordPress image size: thumbnail, medium, large, full."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2235
+msgid "CSS gap between gallery items."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2236
+msgid "CSS border-radius for each thumbnail."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2237
+msgid "Render the vessel name as a heading above the gallery."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2241
+msgid "4-column gallery with large thumbnails."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2247
+msgid "Grid of deck-plan images for the vessel. Same display options as the gallery, with a larger default image size."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2250
+#: src/Admin/SettingsPage.php:2294
+#: src/Admin/SettingsPage.php:2305
+#: src/Admin/SettingsPage.php:2317
+#: src/Admin/SettingsPage.php:2328
+#: src/Admin/SettingsPage.php:2524
+#: src/Admin/SettingsPage.php:2536
+#: src/Admin/SettingsPage.php:2545
+#: src/Admin/SettingsPage.php:2561
+msgid "Number of columns."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2251
+msgid "Show captions under each deck plan."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2252
+msgid "Open in lightbox on click."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2253
+#: src/Admin/SettingsPage.php:2548
+msgid "WordPress image size."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2254
+#: src/Admin/SettingsPage.php:2549
+#: src/Admin/SettingsPage.php:2564
+msgid "CSS gap."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2255
+#: src/Admin/SettingsPage.php:2550
+#: src/Admin/SettingsPage.php:2565
+msgid "CSS border-radius."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2256
+msgid "Render vessel name above the grid."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2262
+msgid "Static list of the vessel's cabin types pulled from VoyagePort (no availability — for that use [mytrip-available-cabins])."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2265
+#: src/Admin/SettingsPage.php:2274
+#: src/Admin/SettingsPage.php:2283
+#: src/Admin/SettingsPage.php:2292
+#: src/Admin/SettingsPage.php:2303
+#: src/Admin/SettingsPage.php:2315
+#: src/Admin/SettingsPage.php:2326
+#: src/Admin/SettingsPage.php:2337
+msgid "Fetch from VoyagePort on cache miss."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2271
+msgid "Renders the vessel's total passenger capacity as a number."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2280
+msgid "Renders the vessel's category label (Luxury / Mid-Range / Budget)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2289
+msgid "List of onboard facilities (sundeck, jacuzzi, lounge, etc.)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2293
+msgid "Render the vessel name as a heading above the list."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2300
+msgid "List of vessel features / amenities."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2304
+#: src/Admin/SettingsPage.php:2316
+#: src/Admin/SettingsPage.php:2327
+#: src/Admin/SettingsPage.php:2338
+#: src/Admin/SettingsPage.php:2551
+msgid "Render the vessel name as a heading."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2306
+msgid "Optional explicit section heading override."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2312
+msgid "Bulleted list of what is included in the cruise price (meals, transfers, etc.)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2323
+msgid "Bulleted list of what is NOT included in the cruise price."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2334
+msgid "Renders the vessel's cancellation / booking policies."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2344
+msgid "Tabbed view of every itinerary offered by the vessel, with optional route map."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2347
+msgid "Restrict to a single itinerary."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2348
+msgid "Show the route map."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2349
+msgid "Show the tab switcher when multiple itineraries exist."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2350
+msgid "CSS height of the map container."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2358
+msgid "Vessel — availability & pricing"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2362
+msgid "Live list of cabins WITH availability and pricing for the current search (uses session dates). This is the shortcode the Install Wizard places on the Vessel Details page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2364
+msgid "Display the price per cabin."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2365
+msgid "Display the live availability count."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2366
+msgid "Layout: \"grid\" (cards) or \"list\" (table rows)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2368
+msgid "Reads dates and guest count from the active search session, so the visitor must arrive from a search submission for prices to appear."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2373
+msgid "Renders the minimum cabin price for a vessel. Useful in listings and cards."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2376
+msgid "Output format: \"price_only\" (just the number), \"from_price\" (e.g. \"From $2,500\"), \"full\" (with currency and label)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2377
+msgid "Currency code shown when show_currency=true."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2378
+msgid "Display the currency code / symbol."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2381
+msgid "Basic usage: $2,500"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2382
+msgid "\"From $2,500\""
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2383
+msgid "\"Starting at $2,500 per person\""
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2384
+msgid "No currency symbol: 2,500"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2385
+msgid "Override the currency code."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2391
+msgid "Upcoming departures table for one or more vessels, with filters for cruise length, price range, month, vessel type and vessel category, plus optional pagination and sorting. When no vessel is specified (no boat_id, vessels, post meta or ?boat_id GET param), the shortcode falls back to ALL vessels in the catalog and the API only returns those with availability in the requested window — the Vessel column then appears automatically. Results are sorted by per-person price ascending by default; use sort_by / sort_type to change that."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2393
+msgid "Specific vessel ID (or comma-separated IDs). When empty, falls back to all vessels with availability."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2394
+msgid "Comma-separated vessel names (case-insensitive). Resolved to IDs via the vessels list. Takes precedence over boat_id. Example: vessels=\"Endemic, M/C Galaxy\". When empty, falls back to all vessels with availability."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2395
+msgid "Alias for \"vessels\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2396
+msgid "Number of months ahead to load by default when no explicit dates / month are provided. The dropdown always shows 12."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2397
+msgid "Number of guests for availability calculation and pricing."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2398
+msgid "Show the month selector dropdown."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2399
+msgid "Lower bound of the date window (MM/DD/YYYY or YYYY-MM-DD). Overrides months_ahead start."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2400
+msgid "Upper bound of the date window. Overrides months_ahead end."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2401
+msgid "Limit results to a single calendar month. Accepts month name (\"June\", \"Jun\") or number (\"06\"). If the month already passed this year, it rolls forward to next year. Ignored when start_date / end_date is set."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2402
+msgid "Filter by tour length in days. Single value or comma-separated list (e.g. \"8,15\")."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2403
+msgid "Only show departures whose per-person price is at least this amount."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2404
+msgid "Only show departures whose per-person price is at most this amount."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2405
+msgid "Filter by vessel type. Accepts name (Catamaran, Cruise Ship, Yacht, Trimaran, or more specific) or numeric ID."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2406
+msgid "Filter by category: Luxury, Mid-Range (or \"Mid Range\"), Budget — by name or numeric ID."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2407
+msgid "Enable Previous/Next pagination. Accepts yes/no, true/false, 1/0, on/off."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2408
+msgid "Results per page when pagination is enabled. Ignored if pagination=\"no\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2409
+msgid "Sort field: \"price\" (per-person, default), \"date\" (departure date), \"vessel\" (vessel name), or \"length\" (cruise length in days). Departures with no price always sort to the end."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2410
+msgid "Sort direction: \"asc\" (default, cheapest / earliest first) or \"desc\" (most expensive / latest first)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2411
+msgid "Set to \"1\" (admin only) to surface debug info under the table."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2414
+msgid "Basic usage. Auto-detects the vessel from post meta / URL — otherwise lists every vessel with availability, sorted by price."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2415
+msgid "All vessels, 6-month window, cheapest first."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2416
+msgid "Combine departures for two vessels by name (Vessel column appears automatically)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2417
+msgid "Only 8- or 15-day cruises across all vessels."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2418
+msgid "Per-person price between 5,300 and 9,500."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2419
+msgid "Only June departures (rolls forward to next year if June has already passed)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2420
+msgid "Filter by both type and category."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2421
+msgid "Paginate with 5 departures per page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2422
+msgid "Most expensive departures first."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2423
+msgid "Closest departure first (legacy behavior)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2424
+msgid "Longest cruises first."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2430
+msgid "Show all departures available for a specific calendar date."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2435
+msgid "Renders the date the user picked in the search form. Useful to echo back the search context on results / detail pages."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2445
+msgid "Full description of the tour / itinerary."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2447
+#: src/Admin/SettingsPage.php:2456
+#: src/Admin/SettingsPage.php:2466
+msgid "Explicit tour ID."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2448
+msgid "Use the cached version when available."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2454
+msgid "Bulleted list of tour highlights."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2457
+#: src/Admin/SettingsPage.php:2467
+msgid "Use cached data."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2458
+msgid "Output style: \"list\" (bulleted) or \"inline\" (comma-separated)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2464
+msgid "Short summary / abstract of the tour."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2475
+msgid "Widgety integration"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2479
+msgid "Banner photo for a vessel, sourced from Widgety. Only registered when the Widgety token and app ID are configured."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2482
+#: src/Admin/SettingsPage.php:2493
+#: src/Admin/SettingsPage.php:2502
+msgid "Use cached Widgety response."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2483
+#: src/Admin/SettingsPage.php:2574
+msgid "CSS height."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2484
+msgid "Overlay the vessel name."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2490
+msgid "Vessel name from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2499
+msgid "Vessel description from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2508
+msgid "Cabin list pulled from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2511
+#: src/Admin/SettingsPage.php:2521
+#: src/Admin/SettingsPage.php:2533
+#: src/Admin/SettingsPage.php:2560
+#: src/Admin/SettingsPage.php:2583
+#: src/Admin/SettingsPage.php:2592
+#: src/Admin/SettingsPage.php:2601
+#: src/Admin/SettingsPage.php:2613
+#: src/Admin/SettingsPage.php:2623
+msgid "Use cached response."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2518
+msgid "Facilities list from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2522
+#: src/Admin/SettingsPage.php:2534
+msgid "Truncate to N characters."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2523
+msgid "Hide descriptions and render only facility titles."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2530
+msgid "Features list from Widgety. Same parameters as [mytrip_widgety_facilities]."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2535
+msgid "Hide descriptions and render only feature titles."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2542
+msgid "Photo gallery from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2546
+msgid "Show captions under each photo."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2547
+#: src/Admin/SettingsPage.php:2563
+msgid "Lightbox on click."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2557
+msgid "Deck-plan grid from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2562
+msgid "Show captions."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2571
+msgid "Banner for a specific cruise (not a vessel), from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2573
+msgid "Widgety cruise ID."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2575
+msgid "Overlay the cruise name."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2580
+msgid "Cruise name from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2582
+#: src/Admin/SettingsPage.php:2591
+#: src/Admin/SettingsPage.php:2600
+#: src/Admin/SettingsPage.php:2612
+#: src/Admin/SettingsPage.php:2622
+msgid "Widgety cruise reference."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2589
+msgid "Cruise description from Widgety."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2598
+msgid "Departure and arrival dates for a cruise."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2602
+msgid "PHP gmdate() format string."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2603
+msgid "Separator string between dates."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2604
+msgid "Which date to show: \"both\", \"departure\", \"arrival\"."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2610
+msgid "Itinerary for a cruise."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2614
+#: src/Admin/SettingsPage.php:2624
+msgid "Render the section title."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2620
+msgid "Pricing table for a cruise."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2625
+msgid "Custom section title."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2631
+msgid "Renders the full list of ships configured in Widgety. Takes no attributes."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2638
+msgid "Cart, booking & checkout"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2642
+msgid "Legacy / alternative home-page search form layout. Prefer [mytrip-search-form] for new content."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2647
+msgid "Small \"selected vessel\" sticker / card used during the booking flow."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2652
+msgid "Compact summary card for the selected vessel (image, name, dates, total)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2657
+msgid "Renders the cabin-selection step (available cabins, prices, Select buttons)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2662
+msgid "Renders the cabin the user picked. Used as a confirmation block before the booking form."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2667
+msgid "Renders the booking form (guest data, contact info, payment selection)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2672
+msgid "Renders a single configurable input inside the booking form. Used internally by the form template; rarely placed directly by users."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2677
+msgid "Renders the first available cabin choice. Used in compact listings / sidebars."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2682
+msgid "Success message shown on the \"Thank you\" page after a booking is completed."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2687
+msgid "Confirmation message after a product (cabin / extra) is added to the cart. Place on the cart / checkout page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2692
+msgid "Error message shown when adding to cart fails. Place on the cart / checkout page."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2699
+msgid "Promotions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2703
+msgid "Renders the configured promotions / discounts block (banners, codes, \"Book by X\" countdowns)."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2793
+msgid "Save Widgety Options"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2798
+msgid "Configure your Widgety integration credentials to enable chat and customer support features in your booking engine."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2803
+msgid "You can obtain these credentials from your Widgety dashboard."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2812
+msgid "Save Post Types Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2816
+msgid "About Meta Boxes"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2817
+msgid "This setting controls which post types will display both the GDS (Vessel & Tour Selection) and Widgety Integration meta boxes in the WordPress editor."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2822
+msgid "Select the post types where you want these meta boxes to appear. Changes take effect immediately after saving."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2832
+msgid "— Select Post Type —"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2844
+msgid "Select the post type for automatic cruise creation."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2854
+msgid "— Select Template Page —"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2876
+msgid "Select a template page from the chosen post type. This page will be used as a template for automatic cruise creation."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2889
+msgid "Please configure Widgety Token and App ID above to view operators and ships."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2898
+msgid "No operators found. Please check your Widgety credentials."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2911
+msgid "Please select a post type and template page above to enable automatic cruise creation."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2931
+msgid "Select All"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:2958
+msgid "Select the ships you want to enable for automatic cruise creation. Cruises will be created based on the template page settings above."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3039
+msgid "Post type is required."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3111
+msgid "Cruise refresh session expired. Please try again."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3186
+msgid "An error occurred: "
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3189
+msgid "A fatal error occurred: "
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3214
+msgid "Post type and template page must be selected."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3218
+#: src/Admin/SettingsPage.php:3931
+msgid "No ships selected. Please select at least one ship."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3223
+msgid "Template page not found."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3229
+#: src/Admin/SettingsPage.php:3937
+msgid "Failed to fetch operators data."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3842
+msgid "Please configure Widgety Token and App ID above to manage regions."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3849
+msgid "Please select at least one ship above to fetch available regions."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3859
+msgid "Click to fetch unique regions from all tours in the selected operators and ships."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3865
+msgid "Available Regions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3866
+msgid "Select the regions you want to include when creating automatic cruises. Only tours from selected regions will be created."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:3889
+msgid "No regions found. Click \"Refresh Regions\" to fetch available regions from your selected ships."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4028
+msgid "No regions found in the selected ships' tours. Tours may not have region information."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4035
+msgid "%d unique region found and saved."
+msgid_plural "%d unique regions found and saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/SettingsPage.php:4491
+msgid "No images found for cruise %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4508
+msgid "Banner image for %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4521
+msgid "Failed to download banner image for %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4533
+#: src/Admin/SettingsPage.php:4550
+msgid "Thumbnail image for %s"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:4542
+msgid "Failed to download thumbnail image for %s"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:47
+#: src/Admin/WidgetyCruisesPage.php:48
+#: src/Admin/WidgetyCruisesPage.php:62
+msgid "Widgety Cruises"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:66
+msgid "Active Cruises"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:69
+msgid "Deleted Cruises"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:75
+msgid "Filters"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:80
+msgid "Cruise Line (Operator)"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:83
+#: src/Admin/WidgetyCruisesPage.php:664
+msgid "All Operators"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:93
+#: src/Admin/WidgetyCruisesPage.php:665
+msgid "All Ships"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:100
+msgid "Region"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:103
+msgid "All Regions"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:122
+msgid "Date From"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:129
+msgid "Date To"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:137
+#: templates/shortcodes/search-engine/side-form.php:116
+msgid "Apply Filters"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:140
+msgid "Reset Filters"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:148
+msgid "Total Cruises:"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:155
+msgid "Actions:"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:158
+msgid "Select Action"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:161
+msgid "Avoid Creation"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:162
+msgid "Refresh Cache"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:165
+#: templates/shortcodes/search-engine/search-form.php:120
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:171
+msgid "Select filters and click \"Apply Filters\" to load cruises."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:178
+msgid "Deleted Cruises History"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:179
+msgid "This table shows all cruises that were automatically deleted because they are no longer available in the Widgety API."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:187
+msgid "No deleted cruises found."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:192
+msgid "Rebuild Redirects"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:195
+#: src/Admin/WidgetyCruisesPage.php:729
+#: src/Admin/WidgetyCruisesPage.php:734
+msgid "Clear History"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:202
+msgid "Cruise Name"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:203
+msgid "Post Title"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:206
+msgid "Cruise ID"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:207
+msgid "Redirect URL"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:208
+msgid "Deleted At"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:225
+msgid "View redirect target"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:252
+#: src/Admin/WidgetyCruisesPage.php:318
+msgid "Security check failed. Please refresh the page."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:579
+msgid "Published"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:581
+msgid "Pending Review"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:582
+msgid "Private"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:583
+msgid "Trash"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:584
+msgid "Scheduled"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:606
+msgid "Deleted cruises history cleared successfully."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:628
+msgid "RedirectHandler class not found."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:667
+msgid "Error loading data. Please try again."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:668
+msgid "No cruises found matching your filters."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:677
+msgid "This will rebuild redirect mappings for all deleted cruises. Continue?"
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:683
+msgid "Rebuilding..."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:694
+msgid "Redirects rebuilt successfully."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:697
+msgid "Failed to rebuild redirects."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:702
+msgid "Failed to rebuild redirects. Please try again."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:710
+msgid "Are you sure you want to clear the deleted cruises history? This action cannot be undone."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:715
+msgid "Clearing..."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:728
+msgid "Failed to clear history."
+msgstr ""
+
+#: src/Admin/WidgetyCruisesPage.php:733
+msgid "Failed to clear history. Please try again."
+msgstr ""
+
+#: src/Core/RedirectHandler.php:112
+msgid "%d redirect mapping updated."
+msgid_plural "%d redirect mappings updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/TransientStore.php:100
+msgid "Cleared %d cached entry."
+msgid_plural "Cleared %d cached entries."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Core/TransientStore.php:105
+msgid "Cleared the cached entries from the object cache."
+msgstr ""
+
+#: src/Core/TransientStore.php:108
+msgid "This site uses an object cache that cannot clear entries selectively, so nothing was removed. Cached data will refresh on its own within a few hours."
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:245
+#: templates/shortcodes/boat/next-departures.php:195
+msgid "Previous"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:246
+#: templates/shortcodes/boat/next-departures.php:209
+msgid "Next"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:249
+#: templates/shortcodes/boat/next-departures.php:201
+msgid "Page %1$d of %2$d (%3$d departures)"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1549
+#: src/Frontend/NextDeparturesShortcode.php:1767
+#: templates/shortcodes/boat/next-departures.php:115
+msgid "Dates"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1551
+#: templates/shortcodes/boat/next-departures.php:117
+msgid "Vessel"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1578
+#: templates/shortcodes/boat/next-departures.php:144
+#: templates/shortcodes/search-engine/search-results.php:122
+msgid "From:"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1594
+#: templates/shortcodes/search-engine/search-results-cards.php:153
+#: templates/shortcodes/search-engine/search-results.php:137
+msgid "Set departure promotion"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1600
+#: templates/shortcodes/boat/next-departures.php:148
+#: templates/shortcodes/search-engine/search-results.php:142
+msgid "Per Person"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1638
+#: src/Frontend/NextDeparturesShortcode.php:1778
+#: src/Frontend/NextDeparturesShortcode.php:1816
+#: templates/shortcodes/boat/next-departures.php:185
+msgid "No departures found for the selected period."
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1670
+#: templates/shortcodes/search-engine/search-results-cards.php:228
+#: templates/shortcodes/search-engine/search-results-cards.php:335
+#: templates/shortcodes/search-engine/search-results.php:231
+#: templates/shortcodes/search-engine/search-results.php:340
+msgid "Save"
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1814
+#: templates/shortcodes/boat/next-departures.php:219
+msgid "Loading departure information..."
+msgstr ""
+
+#: src/Frontend/NextDeparturesShortcode.php:1815
+msgid "Error loading departure information"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:763
+msgid "Price: Low to High"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:764
+msgid "Price: High to Low"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:765
+msgid "Name: A to Z"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:766
+msgid "Name: Z to A"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:767
+msgid "Date: Earliest First"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:768
+msgid "Date: Latest First"
+msgstr ""
+
+#: src/Frontend/SearchResultsShortcode.php:833
+msgid "Please use the search form to find available cruises."
+msgstr ""
+
+#: src/Frontend/Widgety/CruiseItineraryShortcode.php:168
+#: src/Frontend/Widgety/CruiseItineraryShortcode.php:175
+msgid "No itinerary information available."
+msgstr ""
+
+#: src/Frontend/Widgety/CruiseItineraryShortcode.php:196
+msgid "Day %d"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:263
+msgid "Cabin Type"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:264
+msgid "Room Type"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:265
+msgid "Price per Person"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:294
+#: templates/shortcodes/boat/cabins.php:35
+#: templates/shortcodes/search-engine/search-results-cards.php:88
+msgid "per person"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:300
+msgid "Contact us"
+msgstr ""
+
+#: src/Frontend/Widgety/CruisePricingShortcode.php:327
+msgid "Please contact us for current pricing and availability."
+msgstr ""
+
+#: src/Shortcodes/AbstractShortcode.php:127
+msgid "API credentials not configured"
+msgstr ""
+
+#: src/Shortcodes/Boat/AvailableCabinsShortcode.php:62
+msgid "Cabin selection isn’t available for this vessel. Please use the enquiry form to request your dates."
+msgstr ""
+
+#: src/Shortcodes/Boat/AvailableCabinsShortcode.php:105
+msgid "Choose a cruise to see vessel details and availability."
+msgstr ""
+
+#: src/Shortcodes/Boat/AvailableCabinsShortcode.php:106
+msgid "Search cruises"
+msgstr ""
+
+#: src/Shortcodes/Boat/AvailableCabinsShortcode.php:253
+msgid "All Vessel"
+msgstr ""
+
+#: src/Shortcodes/Boat/AvailableCabinsShortcode.php:254
+msgid "Book the whole vessel for your group and dates."
+msgstr ""
+
+#: src/Shortcodes/Boat/BannerPhotosShortcode.php:60
+msgid "No banner photos available for this vessel"
+msgstr ""
+
+#: src/Shortcodes/Boat/BoatDescriptionShortcode.php:56
+msgid "No description available for this vessel"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:58
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:49
+msgid "Luxury"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:59
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:50
+msgid "Mid-Range"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:60
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:51
+msgid "Budget"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:67
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:58
+msgid "Motor Catamaran"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:68
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:59
+msgid "Cruise Ship"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:69
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:60
+msgid "Motor Yacht"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:70
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:61
+msgid "Sailor Yacht"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:71
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:62
+msgid "Diving Yacht"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:72
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:63
+msgid "Trimaran"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:79
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:70
+msgid "15 Days / 14 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:80
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:71
+msgid "11 Days / 10 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:81
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:72
+msgid "9 Days / 8 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:82
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:73
+msgid "8 Days / 7 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:83
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:74
+msgid "6 Days / 5 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:84
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:75
+msgid "5 Days / 4 Nights"
+msgstr ""
+
+#: src/Shortcodes/SearchEngine/SearchFormShortcode.php:85
+#: src/Shortcodes/SearchEngine/SideFormShortcode.php:76
+msgid "4 Days / 3 Nights"
+msgstr ""
+
+#: templates/shortcodes/boat/available-cabins.php:152
+msgid "Availability:"
+msgstr ""
+
+#: templates/shortcodes/boat/available-cabins.php:152
+#: templates/shortcodes/search-engine/search-results-cards.php:124
+#: templates/shortcodes/search-engine/search-results.php:113
+msgid "Inquire for availability"
+msgstr ""
+
+#: templates/shortcodes/boat/available-cabins.php:245
+msgid "Adults"
+msgstr ""
+
+#: templates/shortcodes/boat/available-cabins.php:251
+msgid "Children"
+msgstr ""
+
+#: templates/shortcodes/boat/banner-photos.php:24
+msgid "No banner photos available for this vessel."
+msgstr ""
+
+#: templates/shortcodes/boat/cabins.php:49
+msgid "Capacity:"
+msgstr ""
+
+#: templates/shortcodes/boat/cabins.php:50
+msgid "guests"
+msgstr ""
+
+#: templates/shortcodes/boat/cabins.php:56
+msgid "Size:"
+msgstr ""
+
+#: templates/shortcodes/boat/cabins.php:63
+msgid "Amenities:"
+msgstr ""
+
+#: templates/shortcodes/boat/cabins.php:77
+msgid "Cabin information not available"
+msgstr ""
+
+#: templates/shortcodes/boat/capacity.php:16
+msgid "passengers"
+msgstr ""
+
+#: templates/shortcodes/boat/capacity.php:20
+msgid "Capacity not available"
+msgstr ""
+
+#: templates/shortcodes/boat/gallery.php:29
+msgid "No gallery photos available for this vessel."
+msgstr ""
+
+#: templates/shortcodes/boat/itineraries.php:26
+msgid "No itinerary data available for this vessel."
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:43
+msgid "Departure:"
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:50
+msgid "Arrival:"
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:79
+msgid "Day by Day Itinerary"
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:118
+msgid "Day %s"
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:135
+msgid "AM"
+msgstr ""
+
+#: templates/shortcodes/boat/itinerary-single.php:158
+msgid "PM"
+msgstr ""
+
+#: templates/shortcodes/boat/next-departures.php:91
+msgid "Select Month:"
+msgstr ""
+
+#: templates/shortcodes/boat/next-departures.php:94
+msgid "Next 3 Months"
+msgstr ""
+
+#: templates/shortcodes/boat/next-departures.php:103
+msgid "Filter"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:13
+msgid "No Cruises Found"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:17
+msgid "Try:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:19
+msgid "Adjusting your departure date"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:20
+msgid "Changing the number of passengers"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:21
+msgid "Selecting different cruise categories or types"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:22
+msgid "Expanding your price range"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:27
+msgid "Need help finding the perfect cruise?"
+msgstr ""
+
+#: templates/shortcodes/search-engine/no-results.php:28
+msgid "Contact Our Experts"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:61
+msgid "Start Date:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:65
+msgid "End Date:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:82
+msgid "Cabin Configuration"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:92
+#: templates/shortcodes/search-engine/search-form.php:136
+msgid "Adults in Cabin %d:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:94
+#: templates/shortcodes/search-engine/search-form.php:138
+msgid "Select"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:100
+#: templates/shortcodes/search-engine/search-form.php:144
+msgid "Children in Cabin %d:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:113
+#: templates/shortcodes/search-engine/search-form.php:157
+msgid "Add Cabin"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:116
+#: templates/shortcodes/search-engine/search-form.php:160
+msgid "Remove Cabin"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:128
+msgid "Cabin Configuration:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:170
+msgid "Show Filters"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:176
+msgid "Filter Options"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:179
+#: templates/shortcodes/search-engine/side-form.php:33
+msgid "Cruise Category:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:181
+msgid "Any Category"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:188
+msgid "Cruise Type/Vessel Type:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:190
+msgid "Any Type"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:198
+#: templates/shortcodes/search-engine/side-form.php:58
+msgid "Tour Length:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:200
+msgid "Any Length"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:207
+msgid "Price Range (USD):"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:242
+msgid "Search Cruises"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-form.php:248
+msgid "Searching for cruises..."
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:54
+#: templates/shortcodes/search-engine/search-results.php:33
+msgid "No cruises found"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:55
+#: templates/shortcodes/search-engine/search-results.php:34
+msgid "Please try adjusting your search criteria."
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:61
+#: templates/shortcodes/search-engine/search-results.php:40
+msgid "Showing %d cruises"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:104
+msgid "Promotion"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:120
+msgid "spaces"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:128
+#: templates/shortcodes/search-engine/search-results.php:115
+msgid "Sold Out"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:180
+msgid "No departures available."
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:200
+#: templates/shortcodes/search-engine/search-results.php:203
+msgid "Departure Promotion"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:205
+#: templates/shortcodes/search-engine/search-results.php:208
+msgid "Promotion Type"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:207
+#: templates/shortcodes/search-engine/search-results.php:210
+msgid "— None —"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:214
+#: templates/shortcodes/search-engine/search-results.php:217
+msgid "Value"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:219
+#: templates/shortcodes/search-engine/search-results.php:222
+msgid "Custom Label (optional)"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:220
+#: templates/shortcodes/search-engine/search-results.php:223
+msgid "e.g. Black Friday 20% Off"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results-cards.php:223
+#: templates/shortcodes/search-engine/search-results.php:226
+msgid "Remove Promotion"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results.php:88
+msgid "Departure Dates"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results.php:92
+msgid "Action"
+msgstr ""
+
+#: templates/shortcodes/search-engine/search-results.php:109
+msgid "Available:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:26
+msgid "Filter Cruises By:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:35
+#: templates/shortcodes/search-engine/side-form.php:47
+#: templates/shortcodes/search-engine/side-form.php:60
+msgid "Choose One"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:45
+msgid "Cruise Type:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:72
+msgid "Price Range:"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:74
+msgid "Min"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:84
+msgid "Max"
+msgstr ""
+
+#: templates/shortcodes/search-engine/side-form.php:119
+msgid "Clear All"
+msgstr ""
+
+#: templates/shortcodes/tour/description.php:19
+msgid "Tour description not available"
+msgstr ""
+
+#: templates/shortcodes/tour/highlights.php:64
+msgid "Tour highlights not available"
+msgstr ""
+
+#: templates/shortcodes/tour/resume.php:19
+msgid "Tour summary not available"
+msgstr ""

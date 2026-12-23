@@ -1,0 +1,99 @@
+/* Consolidated from static <style> blocks previously printed inline by the
+   admin screens. Enqueued on admin_enqueue_scripts. */
+
+/* src/Admin/ItineraryPage.php:48 */
+.mytrip-wizard-app .select2-container{width:100%!important}
+.mytrip-wizard-app .select2-container--default .select2-selection--single{height:38px;border:1px solid #d1d5db;border-radius:8px;display:flex;align-items:center}
+.mytrip-wizard-app .select2-container--default .select2-selection--single .select2-selection__rendered{line-height:38px;padding-left:12px;color:#1d2327}
+.mytrip-wizard-app .select2-container--default .select2-selection--single .select2-selection__arrow{height:36px}
+.mytrip-wizard-app .select2-container--default.select2-container--focus .select2-selection--single{border-color:#1e6091;box-shadow:0 0 0 3px rgba(30,96,145,.15)}
+.select2-dropdown{border-color:#d1d5db;z-index:100001}
+.select2-container{z-index:100001}
+.select2-container--default .select2-results__option--highlighted[aria-selected]{background:#1e6091}
+
+/* src/Admin/SettingsPage.php:1991 */
+.mytrip-shortcode-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: #fff;
+        }
+        .mytrip-shortcode-title {
+            color: #0073aa;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .mytrip-shortcode-code {
+            background: #f1f1f1;
+            padding: 10px;
+            border-radius: 3px;
+            font-family: monospace;
+            margin: 10px 0;
+            border-left: 4px solid #0073aa;
+        }
+        .mytrip-param-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .mytrip-param-table th,
+        .mytrip-param-table td {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        .mytrip-param-table th {
+            background: #f9f9f9;
+            font-weight: 600;
+        }
+        .mytrip-param-table code {
+            background: #f1f1f1;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 12px;
+        }
+        .mytrip-example {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 3px;
+            margin: 10px 0;
+        }
+        .mytrip-example code {
+            background: #fff;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .mytrip-category {
+            background: #0073aa;
+            color: white;
+            padding: 10px 15px;
+            margin: 20px 0 10px 0;
+            border-radius: 3px;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        .mytrip-aliases {
+            margin-top: 10px;
+            padding: 8px 12px;
+            background: #f6f7f7;
+            border-radius: 3px;
+            font-size: 12px;
+            color: #50575e;
+        }
+        .mytrip-aliases code {
+            background: #fff;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-right: 4px;
+        }
+
+/* src/Admin/MetaBox.php:133 */
+.mytrip-meta-field {
+            margin-bottom: 15px;
+        }
+        .mytrip-meta-field label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }

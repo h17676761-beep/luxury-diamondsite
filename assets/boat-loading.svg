@@ -1,0 +1,45 @@
+<svg width="80" height="60" viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .boat { fill: #2c5aa0; }
+      .sail { fill: #ffffff; }
+      .wave { fill: none; stroke: #4a90e2; stroke-width: 2; }
+      .sun { fill: #ffd700; }
+    </style>
+  </defs>
+  
+  <!-- Sun -->
+  <circle class="sun" cx="65" cy="15" r="8">
+    <animateTransform attributeName="transform" type="rotate" values="0 65 15;360 65 15" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Waves -->
+  <path class="wave" d="M0,45 Q10,40 20,45 T40,45 T60,45 T80,45">
+    <animate attributeName="d" values="M0,45 Q10,40 20,45 T40,45 T60,45 T80,45;M0,45 Q10,50 20,45 T40,45 T60,45 T80,45;M0,45 Q10,40 20,45 T40,45 T60,45 T80,45" dur="2s" repeatCount="indefinite"/>
+  </path>
+  
+  <path class="wave" d="M0,50 Q15,45 30,50 T60,50 T90,50">
+    <animate attributeName="d" values="M0,50 Q15,45 30,50 T60,50 T90,50;M0,50 Q15,55 30,50 T60,50 T90,50;M0,50 Q15,45 30,50 T60,50 T90,50" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Boat hull -->
+  <path class="boat" d="M15,35 L45,35 L50,40 L10,40 Z">
+    <animateTransform attributeName="transform" type="translate" values="0,0;2,-1;0,0;-2,1;0,0" dur="3s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Mast -->
+  <line x1="30" y1="35" x2="30" y2="15" stroke="#8B4513" stroke-width="2">
+    <animateTransform attributeName="transform" type="translate" values="0,0;2,-1;0,0;-2,1;0,0" dur="3s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Sail -->
+  <path class="sail" d="M30,15 L30,30 L45,25 Z">
+    <animateTransform attributeName="transform" type="translate" values="0,0;2,-1;0,0;-2,1;0,0" dur="3s" repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Loading text -->
+  <text x="40" y="55" font-family="Arial, sans-serif" font-size="10" fill="#666" text-anchor="middle">
+    <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite"/>
+    Loading...
+  </text>
+</svg>

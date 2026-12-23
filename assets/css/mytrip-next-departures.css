@@ -1,0 +1,240 @@
+/* Next Departures Styling - Using Search Results Colors */
+.mytrip-next-departures {
+    margin: 20px 0;
+}
+
+.mytrip-departures-selector {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 5px;
+}
+
+.mytrip-selector-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.mytrip-selector-label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.mytrip-month-select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    min-width: 200px;
+}
+
+/* Filter button using Search Cruises button colors */
+.mytrip-filter-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.mytrip-filter-btn:hover {
+    background: #218838;
+}
+
+/* Departures table using search results table colors */
+.mytrip-departures-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.mytrip-departures-table th,
+.mytrip-departures-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+}
+
+.mytrip-departures-table th {
+    background: #2c5aa0;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.mytrip-departures-table td {
+    background: #fff;
+}
+
+.mytrip-departures-table tr:hover td {
+    background: #f8f9fa;
+}
+
+.mytrip-departures-table tr:last-child td {
+    border-bottom: none;
+}
+
+.mytrip-departure-availability {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.mytrip-price-from {
+    font-weight: 600;
+    color: #2c5530;
+}
+
+.mytrip-price-per {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.mytrip-price-discount {
+    background: #e74c3c;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.mytrip-action-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* Action buttons using search results colors */
+.mytrip-inquire-btn,
+.mytrip-select-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.mytrip-inquire-btn {
+    background: #007cba;
+    color: white;
+}
+
+.mytrip-inquire-btn:hover {
+    background: #0056b3;
+}
+
+/* Select button using search results select-btn colors */
+.mytrip-select-btn {
+    background: #3498db;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.mytrip-select-btn:hover {
+    background: #2980b9;
+    color: white;
+    text-decoration: none;
+}
+
+.mytrip-no-departures {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+.mytrip-loading {
+    text-align: center;
+    padding: 40px;
+}
+
+.mytrip-loading-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mytrip-spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #007cba;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.mytrip-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #f5c6cb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mytrip-selector-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .mytrip-month-select {
+        min-width: auto;
+        width: 100%;
+    }
+    
+    .mytrip-departures-table {
+        font-size: 0.9em;
+    }
+    
+    .mytrip-departures-table th,
+    .mytrip-departures-table td {
+        padding: 8px;
+    }
+    
+    .mytrip-action-buttons {
+        flex-direction: column;
+    }
+    
+    .mytrip-inquire-btn,
+    .mytrip-select-btn {
+        width: 100%;
+    }
+}

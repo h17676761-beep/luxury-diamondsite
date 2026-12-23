@@ -1,0 +1,76 @@
+.mytrip-widgety-cruises-filters {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.mytrip-widgety-cruises-filters h2 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #23282d;
+}
+
+#bulk-actions-bar {
+    background: #fff;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+#bulk-actions-bar label {
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+#bulk-action-selector {
+    min-width: 200px;
+    margin-right: 10px;
+}
+
+#cruises-container table {
+    margin-top: 0;
+}
+
+#cruises-container table th {
+    font-weight: 600;
+    background: #f9f9f9;
+}
+
+#cruises-container table .check-column {
+    width: 2.2em;
+    padding: 8px 0 0 3px;
+    vertical-align: top;
+}
+
+#cruises-container table .check-column input[type="checkbox"] {
+    margin: 0;
+}
+
+#select-all-cruises {
+    cursor: pointer;
+}
+
+.cruise-checkbox {
+    cursor: pointer;
+}
+
+#cruises-container table td {
+    vertical-align: top;
+    padding: 12px 10px;
+}
+
+#cruises-container table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+#cruises-stats {
+    background: #e7f5fe;
+    border-left: 4px solid #0073aa;
+}
+
+.spinner.is-active {
+    visibility: visible;
+}

@@ -1,0 +1,994 @@
+/* Galapagos Booking Engine Search Form Styles */
+.mytrip-search-form {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Search Results Styles */
+.mytrip-search-results {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.mytrip-results-count {
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Modern Card Layout */
+.mytrip-yacht-listing {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.mytrip-yacht-listing:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    transform: translateY(-2px);
+}
+
+.mytrip-yacht-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 24px 24px 16px 24px;
+    background: #fff;
+    border-bottom: none;
+}
+
+.mytrip-yacht-title-section {
+    flex: 1;
+}
+
+.mytrip-yacht-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0 0 8px 0;
+    line-height: 1.2;
+}
+
+/* Removed star rating styles as not needed */
+
+.mytrip-yacht-price {
+    text-align: right;
+    background: #f8f9fa;
+    padding: 16px;
+    border-radius: 8px;
+    min-width: 140px;
+}
+
+.mytrip-price-label {
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 400;
+}
+
+.mytrip-price-amount {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c5aa0;
+    line-height: 1;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.mytrip-price-currency {
+    font-size: 18px;
+    color: #666;
+    margin-left: 2px;
+}
+
+.mytrip-price-per {
+    font-size: 11px;
+    color: #666;
+    display: block;
+    margin-top: 2px;
+}
+
+.mytrip-yacht-content {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 24px;
+    padding: 0 24px;
+    align-items: flex-start;
+}
+
+.mytrip-yacht-image {
+    flex: 0 0 280px !important;
+    min-width: 280px;
+    order: 1;
+}
+
+.mytrip-yacht-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #f5f5f5;
+    display: block;
+}
+
+.mytrip-yacht-info {
+    flex: 1 !important;
+    min-width: 0;
+    order: 2;
+}
+
+.mytrip-yacht-description {
+    color: #555;
+    line-height: 1.6;
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.mytrip-yacht-description p {
+    margin: 0;
+    padding: 0;
+}
+
+.mytrip-yacht-departures {
+    padding: 20px 24px 24px 24px;
+    background: #fafafa;
+    margin-top: 16px;
+}
+
+.mytrip-departures-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.mytrip-departures-table th {
+    background: #2c5aa0;
+    color: white;
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.mytrip-departures-table td {
+    padding: 16px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: top;
+    background: #fff;
+}
+
+.mytrip-departures-table tr:hover td {
+    background: #f8f9fa;
+}
+
+.mytrip-departures-table tr:last-child td {
+    border-bottom: none;
+}
+
+.mytrip-departure-dates {
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    font-size: 12pt;
+}
+
+.mytrip-departure-itinerary {
+    color: #666;
+}
+
+.mytrip-departure-availability {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.mytrip-departure-price {
+    text-align: right;
+    min-width: 120px;
+}
+
+.mytrip-price-from {
+    font-size: 18px;
+    font-weight: bold;
+    color: #2c5aa0;
+}
+
+.mytrip-price-discount {
+    background: #e74c3c;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: inline-block;
+    text-transform: uppercase;
+}
+
+.mytrip-price-note {
+    font-size: 10px;
+    color: #e74c3c;
+    margin-top: 3px;
+    font-style: italic;
+}
+
+.mytrip-departure-price .mytrip-price-per {
+    font-size: 11px;
+    color: #666;
+    margin-top: 2px;
+    display: block;
+    margin-left: 55px;
+}
+
+.mytrip-select-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.mytrip-select-btn:hover {
+    background: #2980b9;
+    color: white;
+    text-decoration: none;
+}
+
+.mytrip-sorting {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.mytrip-sorting label {
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+.mytrip-sorting select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    .mytrip-search-results {
+        padding: 16px;
+        margin: 16px auto;
+    }
+    
+    .mytrip-yacht-listing {
+        margin-bottom: 20px;
+        border-radius: 8px;
+    }
+    
+    .mytrip-yacht-header {
+        flex-direction: column;
+        padding: 20px 20px 16px 20px;
+        gap: 16px;
+    }
+    
+    .mytrip-yacht-name {
+        font-size: 24px;
+    }
+    
+    .mytrip-yacht-price {
+        text-align: left;
+        align-self: flex-start;
+        min-width: auto;
+        padding: 12px 16px;
+    }
+    
+    .mytrip-price-amount {
+        font-size: 28px;
+    }
+    
+    .mytrip-yacht-content {
+        flex-direction: column !important;
+        gap: 16px;
+        padding: 0 20px;
+    }
+    
+    .mytrip-yacht-image {
+        flex: none !important;
+        width: 100%;
+        order: 1 !important;
+    }
+    
+    .mytrip-yacht-info {
+        order: 2 !important;
+    }
+    
+    .mytrip-yacht-image img {
+        height: 180px;
+    }
+    
+    .mytrip-yacht-departures {
+        padding: 16px 20px 20px 20px;
+        margin-top: 12px;
+    }
+    
+    .mytrip-departures-table {
+        font-size: 13px;
+        margin-top: 12px;
+    }
+    
+    .mytrip-departures-table th,
+    .mytrip-departures-table td {
+        padding: 12px 8px;
+    }
+    
+    .mytrip-departures-table th {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mytrip-yacht-header {
+        padding: 16px;
+    }
+    
+    .mytrip-yacht-name {
+        font-size: 20px;
+    }
+    
+    .mytrip-yacht-content {
+        padding: 0 16px;
+    }
+    
+    .mytrip-yacht-departures {
+        padding: 12px 16px 16px 16px;
+    }
+    
+    /* Mobile-friendly departures table - convert to card layout */
+    .mytrip-departures-table {
+        border: none;
+        box-shadow: none;
+        background: transparent;
+        margin-top: 8px;
+    }
+    
+    .mytrip-departures-table thead {
+        display: none; /* Hide table headers on mobile */
+    }
+    
+    .mytrip-departures-table tbody {
+        display: block;
+    }
+    
+    .mytrip-departures-table tr {
+        display: block;
+        background: #fff;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        margin-bottom: 12px;
+        padding: 12px;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    }
+    
+    .mytrip-departures-table tr:hover {
+        background: #fff; /* Reset hover for mobile cards */
+    }
+    
+    .mytrip-departures-table tr:hover td {
+        background: transparent;
+    }
+    
+    .mytrip-departures-table td {
+        display: block;
+        padding: 6px 0;
+        border: none;
+        border-bottom: 1px solid #f5f5f5;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    
+    .mytrip-departures-table td:last-child {
+        border-bottom: none;
+        padding-top: 12px;
+        text-align: center;
+    }
+    
+    /* Style the content within each cell */
+    .mytrip-departure-dates {
+        font-weight: 600;
+        color: #333;
+        font-size: 15px;
+        text-align: center;
+        padding: 8px 0;
+        background: #f8f9fa;
+        margin: -12px -12px 8px -12px;
+        border-radius: 8px 8px 0 0;
+    }
+    
+    .mytrip-departures-table .mytrip-departure-itinerary {
+        color: #666 !important;
+        font-size: 14px !important;
+        padding: 4px 0 !important;
+        background: transparent !important;
+        text-align: left !important;
+        width: 100% !important;
+        white-space: normal !important;
+        word-wrap: break-word !important;
+        overflow: visible !important;
+    }
+    
+    .mytrip-departures-table .mytrip-departure-availability {
+        color: #666 !important;
+        font-weight: 600 !important;
+        font-size: 14px !important;
+        text-align: right !important;
+        padding: 4px 0 !important;
+        background: transparent !important;
+    }
+    
+    .mytrip-departures-table .mytrip-departure-price {
+        text-align: left !important;
+        padding: 8px 0 !important;
+        background: transparent !important;
+    }
+    
+    .mytrip-departure-price .mytrip-price-from {
+        font-size: 18px;
+        font-weight: bold;
+        color: #2c5aa0;
+        margin-bottom: 2px;
+    }
+    
+    .mytrip-departure-price .mytrip-price-per {
+        font-size: 12px;
+        color: #666;
+        margin-left: 0;
+    }
+    
+    .mytrip-price-discount {
+        margin: 4px 0;
+        display: inline-block;
+    }
+    
+    /* Select button full width on mobile */
+    .mytrip-select-btn {
+        width: 100%;
+        text-align: center;
+        padding: 12px 16px;
+        font-size: 16px;
+        margin-top: 4px;
+    }
+    
+    /* Force override for mobile departure styles - v2.1 */
+    .mytrip-yacht-departures .mytrip-departures-table .mytrip-departure-price {
+        text-align: left !important;
+    }
+    
+    .mytrip-yacht-departures .mytrip-departures-table .mytrip-departure-itinerary {
+        background: none !important;
+    }
+}
+
+.mytrip-form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.mytrip-form-group {
+    flex: 1;
+    margin-bottom: 15px;
+}
+
+.mytrip-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+.mytrip-form-group input,
+.mytrip-form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.mytrip-form-group input:focus,
+.mytrip-form-group select:focus {
+    outline: none;
+    border-color: #0073aa;
+    box-shadow: 0 0 0 2px rgba(0,115,170,0.2);
+}
+
+.mytrip-cabins-section {
+	margin: 0px 0;
+	padding: 17px 0px;
+	border-radius: 6px;
+}
+
+.mytrip-cabin-config-button {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	background: #ffffff !important;
+	border-radius: 4px;
+	cursor: pointer;
+	font-size: 14px;
+	width: 100%;
+	height: 38px;
+	transition: background-color 0.2s;
+	box-sizing: border-box;
+	margin-top: 0px;
+	vertical-align: top;
+	color: #333333 !important;
+}
+
+.mytrip-cabin-config-button:hover {
+	background: #ffffff !important;
+	border-color: #999 !important;
+	color: #333333 !important;
+}
+
+.mytrip-cabins-section h4 {
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.mytrip-cabin-config {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+}
+
+.mytrip-cabin-config .mytrip-form-group {
+    margin-bottom: 0;
+}
+
+#mytrip-add-cabin {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#mytrip-add-cabin:hover {
+    background: #005a87;
+}
+
+.mytrip-filters-section {
+    margin: 20px 0;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 6px;
+}
+
+.mytrip-filters-section h4 {
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.mytrip-form-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.mytrip-search-button {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 0 30px !important;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    height: 38px !important;
+    line-height: 1 !important;
+    box-sizing: border-box;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    vertical-align: middle;
+    text-decoration: none;
+}
+
+.mytrip-search-button:hover {
+    background: #218838;
+}
+
+.mytrip-loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-style: italic;
+}
+
+.mytrip-error {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.mytrip-cabin-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.mytrip-cabin-actions button {
+    flex: 1;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.mytrip-cabin-remove-last {
+    background: #dc3545;
+    color: white;
+}
+
+.mytrip-cabin-remove-last:hover {
+    background: #c82333;
+}
+
+.mytrip-cabin-remove-last:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .mytrip-form-row {
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    
+    .mytrip-cabin-config {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .mytrip-search-form {
+        padding: 15px;
+        margin: 10px;
+    }
+    
+    /* Enhanced mobile form styling */
+    .mytrip-form-group {
+        width: 100% !important;
+        margin-bottom: 15px !important;
+    }
+    
+    .mytrip-form-group input,
+    .mytrip-form-group select {
+        width: 100% !important;
+        padding: 12px !important;
+        font-size: 16px !important; /* Prevents zoom on iOS */
+        box-sizing: border-box !important;
+    }
+    
+    .mytrip-cabins-section {
+        margin: 15px 0 !important;
+    }
+    
+    .mytrip-cabin-config-button {
+        width: 100% !important;
+        padding: 12px !important;
+        font-size: 16px !important;
+    }
+    
+    .mytrip-search-button {
+        width: 100% !important;
+        padding: 15px !important;
+        font-size: 18px !important;
+        margin-top: 20px !important;
+    }
+    
+    /* Show Filters button mobile styling */
+    .mytrip-filters-section button {
+        width: 100% !important;
+        margin-bottom: 15px !important;
+    }
+}
+
+/* jQuery UI Datepicker customization */
+.ui-datepicker {
+    font-size: 14px;
+}
+
+.ui-datepicker .ui-datepicker-title {
+    text-align: center;
+}
+
+/* Search results */
+.mytrip-search-results {
+    margin-top: 30px;
+}
+
+/* Remove conflicting yacht listings styles - using the ones defined earlier */
+
+.mytrip-yacht-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    flex-shrink: 0;
+}
+
+.mytrip-yacht-name {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+    color: #333;
+}
+
+.mytrip-yacht-price {
+    text-align: right;
+}
+
+.mytrip-price-label {
+    font-size: 14px;
+    color: #666;
+}
+
+.mytrip-price-amount {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+.mytrip-price-currency {
+    font-size: 16px;
+    color: #666;
+    margin-left: 5px;
+}
+
+.mytrip-price-per {
+    display: block;
+    font-size: 12px;
+    color: #666;
+}
+
+
+.mytrip-yacht-departures {
+    flex: 1;
+    overflow-x: auto;
+}
+
+/* Departures table */
+.mytrip-departures-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.mytrip-departures-table th {
+    background-color: #666;
+    color: white;
+    padding: 12px 8px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.mytrip-departures-table td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.mytrip-departure-dates {
+    font-weight: 600;
+    color: #333;
+}
+
+.mytrip-departure-itinerary {
+    font-size: 14px;
+    color: #555;
+}
+
+.mytrip-departure-availability {
+    font-size: 14px;
+    color: #666;
+}
+
+.mytrip-departure-price {
+    text-align: left;
+}
+
+.mytrip-price-discount {
+    background: #e74c3c;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: inline-block;
+    margin-left: 55px;
+}
+
+.mytrip-price-from {
+    font-weight: bold;
+    color: #333;
+}
+
+.mytrip-price-note {
+    font-size: 11px;
+    color: #666;
+}
+
+.mytrip-select-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.mytrip-select-btn:hover {
+    background: #2980b9;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .mytrip-yacht-info {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .mytrip-yacht-image {
+        flex: none;
+    }
+    
+    .mytrip-yacht-image img {
+        height: 200px;
+    }
+    
+    .mytrip-yacht-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .mytrip-yacht-price {
+        text-align: left;
+        margin-top: 10px;
+    }
+    
+    .mytrip-departures-table {
+        font-size: 12px;
+    }
+    
+    .mytrip-departures-table th,
+    .mytrip-departures-table td {
+        padding: 8px 4px;
+    }
+}
+
+/* Non-destructive additions for BEM-style structure */
+.mytrip-search {
+    margin: 0 auto;
+}
+
+.mytrip-search:not(.mytrip-layout-horizontal) {
+    max-width: 800px;
+}
+
+.mytrip-search.mytrip-layout-horizontal {
+    max-width: 1200px;
+}
+
+.mytrip-search__row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.mytrip-search__field {
+    flex: 1;
+}
+
+.mytrip-search__label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.mytrip-search__control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Filters visibility toggle (hidden by default unless open) */
+.mytrip-filters {
+    display: none;
+}
+.mytrip-filters.mytrip-filters--open {
+    display: block;
+}
+
+.mytrip-search-results .mytrip-result-item {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #fff;
+}
+
+.mytrip-search-results .mytrip-result-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.mytrip-search-results .mytrip-result-price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #28a745;
+}
+
+.mytrip-pagination {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.mytrip-pagination a,
+.mytrip-pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 2px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.mytrip-pagination .current {
+    background: #0073aa;
+    color: white;
+    border-color: #0073aa;
+}
+
+.mytrip-pagination a:hover {
+    background: #f5f5f5;
+}

@@ -1,0 +1,283 @@
+/**
+ * Galapagos Cruises Page - Admin Styles
+ */
+
+/* Loading state */
+.mytrip-gc-loading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 40px 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+.mytrip-gc-loading .spinner {
+    float: none;
+    margin: 0;
+}
+
+/* Table styles */
+#mytrip-boats-table {
+    margin-top: 10px;
+}
+
+#mytrip-boats-table .column-boat-name {
+    width: 22%;
+}
+
+#mytrip-boats-table .column-boat-id {
+    width: 10%;
+}
+
+#mytrip-boats-table .column-category {
+    width: 10%;
+}
+
+#mytrip-boats-table .column-capacity {
+    width: 8%;
+    text-align: center;
+}
+
+#mytrip-boats-table .column-rack-rate,
+#mytrip-boats-table .column-promo-pct,
+#mytrip-boats-table .column-promo-fixed,
+#mytrip-boats-table .column-other {
+    width: 10%;
+    text-align: center;
+}
+
+#mytrip-boats-table .column-actions {
+    width: 10%;
+    text-align: center;
+}
+
+#mytrip-boats-table code {
+    font-size: 11px;
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.mytrip-gc-zero {
+    color: #999;
+}
+
+.mytrip-gc-value {
+    color: #135e96;
+    font-weight: 600;
+}
+
+.mytrip-gc-has-adjustments {
+    background-color: #f0f7fc !important;
+}
+
+/* Modal styles */
+.mytrip-gc-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mytrip-gc-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.mytrip-gc-modal-content {
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    width: 520px;
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.mytrip-gc-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 24px;
+    border-bottom: 1px solid #e2e4e7;
+}
+
+.mytrip-gc-modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.mytrip-gc-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #666;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: background 0.15s;
+}
+
+.mytrip-gc-modal-close:hover {
+    background: #f0f0f1;
+    color: #1d2327;
+}
+
+.mytrip-gc-modal-body {
+    padding: 24px;
+}
+
+.mytrip-gc-modal-boat-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1d2327;
+    margin: 0 0 20px;
+    padding: 10px 14px;
+    background: #f6f7f7;
+    border-left: 4px solid #2271b1;
+    border-radius: 0 4px 4px 0;
+}
+
+.mytrip-gc-field-group {
+    margin-bottom: 20px;
+}
+
+.mytrip-gc-field-group:last-child {
+    margin-bottom: 0;
+}
+
+.mytrip-gc-field-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    margin-bottom: 4px;
+    color: #1d2327;
+}
+
+.mytrip-gc-field-group .description {
+    font-size: 12px;
+    color: #757575;
+    margin: 0 0 8px;
+    font-style: italic;
+}
+
+.mytrip-gc-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.mytrip-gc-input-wrap input[type="number"] {
+    width: 120px;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+.mytrip-gc-input-suffix,
+.mytrip-gc-input-prefix {
+    font-size: 14px;
+    font-weight: 600;
+    color: #50575e;
+}
+
+.mytrip-gc-modal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 24px;
+    border-top: 1px solid #e2e4e7;
+    background: #f6f7f7;
+    border-radius: 0 0 8px 8px;
+}
+
+.mytrip-gc-modal-footer .spinner {
+    float: none;
+    margin: 0;
+    display: none;
+}
+
+.mytrip-gc-modal-footer .spinner.is-active {
+    display: inline-block;
+    visibility: visible;
+}
+
+#mytrip-save-prices {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Prevent scrolling when modal is open */
+body.mytrip-gc-modal-open {
+    overflow: hidden;
+}
+
+/* ── Active / Inactive toggle (boat visibility) ───────────────────────── */
+.mytrip-gc-switch {
+    position: relative;
+    display: inline-block;
+    width: 42px;
+    height: 22px;
+    vertical-align: middle;
+    cursor: pointer;
+}
+.mytrip-gc-switch input {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.mytrip-gc-switch-slider {
+    position: absolute;
+    inset: 0;
+    background-color: #c3c4c7;
+    border-radius: 22px;
+    transition: background-color 0.2s ease;
+}
+.mytrip-gc-switch-slider::before {
+    content: "";
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    top: 3px;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+.mytrip-gc-switch input:checked + .mytrip-gc-switch-slider {
+    background-color: #2271b1;
+}
+.mytrip-gc-switch input:checked + .mytrip-gc-switch-slider::before {
+    transform: translateX(20px);
+}
+.mytrip-gc-switch input:disabled + .mytrip-gc-switch-slider {
+    opacity: 0.6;
+    cursor: default;
+}
+.mytrip-gc-switch input:focus-visible + .mytrip-gc-switch-slider {
+    box-shadow: 0 0 0 2px #fff, 0 0 0 4px #2271b1;
+}
+/* Dim deactivated rows */
+tr.mytrip-gc-inactive td:not(.column-active) {
+    opacity: 0.5;
+}
